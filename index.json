@@ -341,7 +341,7 @@
     },
     {
       "id": "py16chess_sunfish",
-      "name": "PY16OS",
+      "name": "PYCHESS_SUNFISH",
       "desc": "CHESS SUNFISH",
       "version": "1.0",
       "author": "THOMAS AHLE/ PROFPLANLOZ/ CLAUDE/ GEMINI",
@@ -383,9 +383,9 @@
       ]
     },
     {
-      "id": "carstel",
-      "name": "CARSTEL",
-      "desc": "WALLPAPER CARSTEL",
+      "id": "carstle",
+      "name": "CARSTLE",
+      "desc": "WALLPAPER CARSTLE",
       "version": "1.0",
       "author": "GEMINI",
       "created": "2026-06-14",
@@ -425,12 +425,12 @@
       ]
     },
     {
-      "id": "killerland99",
-      "name": "KILLERLAND99",
+      "id": "wallpaper killerland99",
+      "name": "WALLPAPER KILLERLAND99",
       "desc": "WALLPAPER KILLERLAND99",
-      "version": "1.0",
+      "version": "1.1",
       "author": "CHATGPT",
-      "created": "2026-12-07",
+      "created": "2026-12-09",
       "license": "CC0-1.0",
       "lang": [],
       "tags": ["WALLPAPER", "AI"],
@@ -523,9 +523,9 @@
       ]
     },
     {
-      "id": "appel_icon",
-      "name": "APPEL",
-      "desc": "APPEL ICON",
+      "id": "apple_icon",
+      "name": "APPLE",
+      "desc": "APPLE ICON",
       "version": "1.0",
       "author": "GEMINI",
       "created": "2026-06-01",
@@ -655,7 +655,7 @@
       "version": "1.0",
       "author": "GEMINI",
       "created": "2026-05-23",
-      "license": "",
+      "license": "CC0-1.0",
       "lang": [],
       "tags": ["ICON", "ART"],
       "files": [
