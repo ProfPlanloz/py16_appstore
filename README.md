@@ -1,4 +1,3 @@
-## Gameplay Video
 
 [![Watch Gameplay](https://img.youtube.com/vi/JOnMAxqrif8/hqdefault.jpg)](https://www.youtube.com/watch?v=JOnMAxqrif8)
 
@@ -20,7 +19,7 @@ The PY16 App Store is a software and asset library for the [PY16 Fantasy Console
 | [CUP16](carts/cup16.pdf) | Soccer |
 | [PY16 Backgammon](carts/py16_backgammon.pdf) | Classic board game |
 | [PY16 Chess / Sunfish](carts/py16chess_sunfish.pdf) | Chess |
-| [Tux Adventure](carts/tux_adventure_gemini_code_test2.pdf) | Jump-and-run adventure |
+| [Tux Adventure](carts/tux_adventure.pdf) | Jump-and-run adventure |
 
 More games, including Arkanoid, Mahjong, Minesweeper and Sudoku, are available as PY16OS apps.
 

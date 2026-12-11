@@ -1,0 +1,57 @@
+diff --git a/apps/README(appstore).md b/apps/README(appstore).md
+index 9bd91ae..21da6fc 100644
+--- a/apps/README(appstore).md
++++ b/apps/README(appstore).md
+@@ -63,7 +63,7 @@ locally:
+ |----------------------------------|--------------|
+ | Plugin code `.py`                | `apps/`      |
+ | Plugin icon `.p16img` (apps/...) | `apps/`      |
+-| Standalone icon (py16img/...)    | `downloads/` |
++| Standalone icon (p16img/...)     | `downloads/` |
+ | Cart `.pdf` / `.p16`             | `downloads/` |
+ | Wallpaper `.p16canvas`           | `downloads/` |
+ | Animation `.p16mov`              | `downloads/` |
+diff --git a/apps/appstore.py b/apps/appstore.py
+index 25b2341..290a794 100644
+--- a/apps/appstore.py
++++ b/apps/appstore.py
+@@ -53,7 +53,7 @@ ROUTING_RULES = [
+     {"prefix": "",          "ext": ".py",     "dest": "apps"},
+     {"prefix": "apps/",     "ext": ".p16img", "dest": "apps"},
+     # standalone Icon-Sammlung -> downloads/
+-    {"prefix": "py16img/",  "ext": ".p16img", "dest": "downloads"},
++    {"prefix": "p16img/",   "ext": ".p16img", "dest": "downloads"},
+     # Carts -> downloads/
+     {"prefix": "",          "ext": ".pdf",    "dest": "downloads"},
+     {"prefix": "",          "ext": ".p16",    "dest": "downloads"},
+diff --git a/apps/appstore/config.py b/apps/appstore/config.py
+index a107c4d..9d08c0a 100644
+--- a/apps/appstore/config.py
++++ b/apps/appstore/config.py
+@@ -39,7 +39,7 @@ ROUTING_RULES = [
+     {"prefix": "",          "ext": ".py",     "dest": "apps"},
+     {"prefix": "apps/",     "ext": ".p16img", "dest": "apps"},
+     # standalone Icon-Sammlung -> downloads/
+-    {"prefix": "py16img/",  "ext": ".p16img", "dest": "downloads"},
++    {"prefix": "p16img/",   "ext": ".p16img", "dest": "downloads"},
+     # Carts -> downloads/
+     {"prefix": "",          "ext": ".pdf",    "dest": "downloads"},
+     {"prefix": "",          "ext": ".p16",    "dest": "downloads"},
+diff --git a/py16os.py b/py16os.py
+index 78bc87c..046b188 100644
+--- a/py16os.py
++++ b/py16os.py
+@@ -2020,7 +2020,12 @@ def update():
+                 windows.append(windows.pop(i)) # Bring to front
+                 lx, ly = mx - win["x"], my - win["y"]
+                 
+-                if m_sec_pressed: break
++                if m_sec_pressed:
++                    # Secondary input (right click / X) goes to plugin windows;
++                    # built-in apps ignore it as before.
++                    if win.get("_plugin") and win["id"] in APPS:
++                        APPS[win["id"]]["update"](win, lx, ly, False, True, False)
++                    break
+ 
+                 if 5 <= lx <= 12 and 4 <= ly <= 11: win["visible"] = False
+                 elif win["w"] - 14 <= lx <= win["w"] - 7 and 4 <= ly <= 11: win["minimized"] = True

@@ -1,19 +1,19 @@
 {
-  "_comment": "PY16OS App-Store Index. Felder pro Eintrag: id, name, desc, version, author, created, license, lang (Liste), tags (Liste), files (Liste).",
+  "_comment": "PY16OS App-Store Index. Felder pro Eintrag: id, name, desc, version, author, created, license, lang (Liste), tags (Liste), files (Liste). id: klein, ohne Leerzeichen. tags: zuerst der Typ (GAME, APP, SYSTEM, WALLPAPER, ICON, ANIMATION), bei Software dann das Format (CART oder PLUGIN), danach Themen. Siehe Wiki: Index-Specification.",
   "apps": [
     {
-      "id": "arkanoid_add",
+      "id": "arkanoid_app",
       "name": "ARKANOID",
-      "desc": "A ARKANOID GAME",
+      "desc": "AN ARKANOID GAME",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE /GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-06-03",
       "license": "GPL V3",
-      "lang": [""],
-      "tags": ["GAME"],
+      "lang": ["DE"],
+      "tags": ["GAME", "PLUGIN", "ARCADE"],
       "files": [
-        "apps/arkanoid_add/arkanoid_add.py",
-        "apps/arkanoid_add/arkanoid_add.p16img"
+        "apps/arkanoid_app/arkanoid_app.py",
+        "apps/arkanoid_app/arkanoid_app.p16img"
       ]
     },
     {
@@ -21,11 +21,11 @@
       "name": "B-IMG",
       "desc": "GRAPHICS PROGRAM FOR .P16IMG",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE /GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-06-02",
       "license": "GPL V3",
-      "lang": ["EN"],
-      "tags": ["GRAPHICS", "TOOL"],
+      "lang": ["DE"],
+      "tags": ["APP", "PLUGIN", "GRAPHICS", "TOOL"],
       "files": [
         "apps/b-img_app/b-img_app.py",
         "apps/b-img_app/b-img_app.p16img"
@@ -36,11 +36,11 @@
       "name": "CALENDAR",
       "desc": "CALENDAR APP",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE /GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-06-01",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["APP"],
+      "tags": ["APP", "PLUGIN", "PRODUCTIVITY"],
       "files": [
         "apps/calendar_app/calendar_app.py",
         "apps/calendar_app/calendar_app.p16img"
@@ -51,26 +51,26 @@
       "name": "CANVAS256",
       "desc": "GRAPHICS PROGRAM FOR .P16CANVAS",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-06-02",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["GRAPHICS", "TOOL"],
+      "tags": ["APP", "PLUGIN", "GRAPHICS", "TOOL"],
       "files": [
         "apps/canvas256_app/canvas256_app.py",
         "apps/canvas256_app/canvas256_app.p16img"
       ]
-    },    
+    },
     {
       "id": "crypto_app",
       "name": "CRYPTO",
       "desc": "CRYPTO LIVE PRICES",
       "version": "1.2",
-      "author": "PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-06-01",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["FINANCE", "LIVE", "NET"],
+      "tags": ["APP", "PLUGIN", "FINANCE", "LIVE", "NET"],
       "files": [
         "apps/crypto_app/crypto_app.py",
         "apps/crypto_app/crypto_app.p16img"
@@ -81,26 +81,26 @@
       "name": "EXCHANGE",
       "desc": "EXCHANGE LIVE PRICES",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-06-01",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["FINANCE", "LIVE", "NET"],
+      "tags": ["APP", "PLUGIN", "FINANCE", "LIVE", "NET"],
       "files": [
         "apps/exchange_app/exchange_app.py",
         "apps/exchange_app/exchange_app.p16img"
       ]
     },
-    {    
+    {
       "id": "mahjong_app",
       "name": "MAHJONG",
       "desc": "MAHJONG GAME",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ GEMINI",
+      "author": "PROFPLANLOZ / GEMINI",
       "created": "2026-05-29",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["GAME"],
+      "tags": ["GAME", "PLUGIN", "PUZZLE"],
       "files": [
         "apps/mahjong_app/mahjong_app.py",
         "apps/mahjong_app/mahjong_app.p16img"
@@ -111,11 +111,11 @@
       "name": "MINEN",
       "desc": "MINESWEEPER GAME",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE / GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-05-30",
       "license": "GPL V3",
       "lang": [],
-      "tags": ["GAME"],
+      "tags": ["GAME", "PLUGIN", "PUZZLE"],
       "files": [
         "apps/minesweeper_app/minesweeper_app.py",
         "apps/minesweeper_app/minesweeper_app.p16img"
@@ -126,11 +126,11 @@
       "name": "NEWS",
       "desc": "RSS FEEDS",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE / GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-06-03",
       "license": "GPL V3",
       "lang": ["DE"],
-      "tags": ["RSS", "LIVE", "NET"],
+      "tags": ["APP", "PLUGIN", "RSS", "LIVE", "NET"],
       "files": [
         "apps/news_app/news_app.py",
         "apps/news_app/news_app.p16img"
@@ -141,11 +141,11 @@
       "name": "OICHIKABU",
       "desc": "A OICHI KABU GAME",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE / GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-06-01",
       "license": "GPL V3",
-      "lang": [],
-      "tags": ["GAME"],
+      "lang": ["EN"],
+      "tags": ["GAME", "PLUGIN", "CARDS"],
       "files": [
         "apps/oichikabu_app/oichikabu_app.py",
         "apps/oichikabu_app/oichikabu_app.p16img"
@@ -156,11 +156,11 @@
       "name": "OLLAMA",
       "desc": "OLLAMA CHAT",
       "version": "1.1",
-      "author": "PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-05-30",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["AI", "CHAT"],
+      "tags": ["APP", "PLUGIN", "AI", "CHAT"],
       "files": [
         "apps/ollama_chat_app/ollama_chat_app.py",
         "apps/ollama_chat_app/ollama_chat_app.p16img"
@@ -171,11 +171,11 @@
       "name": "QRCODE",
       "desc": "QR CODE GENERATOR",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-06-03",
       "license": "GPL V3",
       "lang": ["DE"],
-      "tags": ["QR", "TOOL"],
+      "tags": ["APP", "PLUGIN", "QR", "TOOL", "NET"],
       "files": [
         "apps/qr_code_generator/qr_code_generator.py",
         "apps/qr_code_generator/qr_code_generator.p16img"
@@ -186,11 +186,11 @@
       "name": "SHEETS",
       "desc": "SHEETS FOR .CSV",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-05-28",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["TOOL","CSV"],
+      "tags": ["APP", "PLUGIN", "PRODUCTIVITY", "CSV"],
       "files": [
         "apps/sheets_app/sheets_app.py",
         "apps/sheets_app/sheets_app.p16img"
@@ -201,11 +201,11 @@
       "name": "SUDOKU",
       "desc": "A SUDOKU GAME",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-06-01",
       "license": "GPL V3",
-      "lang": ["EN"],
-      "tags": ["GAME"],
+      "lang": ["DE"],
+      "tags": ["GAME", "PLUGIN", "PUZZLE"],
       "files": [
         "apps/sudoku_app/sudoku_app.py",
         "apps/sudoku_app/sudoku_app.p16img"
@@ -216,11 +216,11 @@
       "name": "VPOKER",
       "desc": "A VIDEOPOKER GAME",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ GEMINI",
+      "author": "PROFPLANLOZ / GEMINI",
       "created": "2026-05-30",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["GAME"],
+      "tags": ["GAME", "PLUGIN", "CARDS"],
       "files": [
         "apps/vpoker_app/vpoker_app.py",
         "apps/vpoker_app/vpoker_app.p16img"
@@ -231,11 +231,11 @@
       "name": "WEATHER",
       "desc": "LIVE WEATHER",
       "version": "1.1",
-      "author": "PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-05-30",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["WEATHER", "LIVE", "NET"],
+      "tags": ["APP", "PLUGIN", "WEATHER", "LIVE", "NET"],
       "files": [
         "apps/weather_app/weather_app.py",
         "apps/weather_app/weather_app.p16img"
@@ -246,11 +246,11 @@
       "name": "BOOT",
       "desc": "BOOT CART",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE",
+      "author": "PROFPLANLOZ / CLAUDE",
       "created": "2025-05-04",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["GAME", "SYSTEM"],
+      "tags": ["SYSTEM", "CART", "LAUNCHER"],
       "files": [
         "carts/boot_cart.pdf"
       ]
@@ -260,11 +260,11 @@
       "name": "CUP16",
       "desc": "SOCCER",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CHATGPT/ CLAUDE",
+      "author": "PROFPLANLOZ / CHATGPT / CLAUDE",
       "created": "2025-10-26",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["CART", "SPORT", "SOCCER"],
+      "tags": ["GAME", "CART", "SPORT", "SOCCER"],
       "files": [
         "carts/cup16.pdf"
       ]
@@ -273,12 +273,12 @@
       "id": "killerland99",
       "name": "KILLERLAND99",
       "desc": "TWIN-STICK-SHOOTER",
-      "version": "1.0",
-      "author": "PROFPLANLOZ/ CHATGPT/ CLAUDE",
+      "version": "1.7",
+      "author": "PROFPLANLOZ / CHATGPT / CLAUDE",
       "created": "2025-12-07",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["CART", "TWIN-STICK-SHOOTER", "HORROR"],
+      "tags": ["GAME", "CART", "SHOOTER", "HORROR"],
       "files": [
         "carts/killerland99.pdf"
       ]
@@ -287,12 +287,12 @@
       "id": "microcity_16",
       "name": "MICROCITY_16",
       "desc": "SIMULATION",
-      "version": "1.0",
-      "author": "PROFPLANLOZ/ CHATGPT",
+      "version": "2.5.1",
+      "author": "PROFPLANLOZ / CHATGPT",
       "created": "2025-12-06",
       "license": "GPL V3",
       "lang": ["EN", "DE"],
-      "tags": ["CART", "SIMULATION", "CITY"],
+      "tags": ["GAME", "CART", "SIMULATION", "CITY"],
       "files": [
         "carts/microcity_16.pdf"
       ]
@@ -301,12 +301,12 @@
       "id": "py16_backgammon",
       "name": "PY16_BACKGAMMON",
       "desc": "BACKGAMMON",
-      "version": "1.0",
-      "author": "PROFPLANLOZ/ GEMINI /CHATGPT",
+      "version": "3.6",
+      "author": "PROFPLANLOZ / GEMINI / CHATGPT",
       "created": "2025-10-26",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["GAME", "BACKGAMMON"],
+      "tags": ["GAME", "CART", "BOARD", "BACKGAMMON"],
       "files": [
         "carts/py16_backgammon.pdf"
       ]
@@ -316,11 +316,11 @@
       "name": "PY16CASINO",
       "desc": "A 5-IN-1 CASINO",
       "version": "1.0",
-      "author": "PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2026-02-24",
       "license": "GPL V3",
       "lang": ["EN", "DE", "ES", "PT", "RO"],
-      "tags": ["GAME", "CART", "CASINO"],
+      "tags": ["GAME", "CART", "CASINO", "CARDS"],
       "files": [
         "carts/py16casino.pdf"
       ]
@@ -330,11 +330,11 @@
       "name": "PY16OS",
       "desc": "A WINDOW DESKTOP",
       "version": "1.1",
-      "author": "PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2025-05-30",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["OS", "SYSTEM", "DESKTOP"],
+      "tags": ["SYSTEM", "CART", "OS", "DESKTOP"],
       "files": [
         "carts/py16os.pdf"
       ]
@@ -344,11 +344,11 @@
       "name": "PYCHESS_SUNFISH",
       "desc": "CHESS SUNFISH",
       "version": "1.0",
-      "author": "THOMAS AHLE/ PROFPLANLOZ/ CLAUDE/ GEMINI",
+      "author": "THOMAS AHLE / PROFPLANLOZ / CLAUDE / GEMINI",
       "created": "2025-05-30",
       "license": "GPL V3",
       "lang": ["EN"],
-      "tags": ["GAME", "CHESS", "SUNFISH"],
+      "tags": ["GAME", "CART", "BOARD", "CHESS"],
       "files": [
         "carts/py16chess_sunfish.pdf",
         "license/LICENSE_GPL_V3.txt"
@@ -362,10 +362,10 @@
       "author": "GEMINI / PROFPLANLOZ",
       "created": "2026-05-12",
       "license": "CC0-1.0",
-      "lang": ["EN"],
+      "lang": ["EN", "DE"],
       "tags": ["GAME", "CART", "PLATFORMER"],
       "files": [
-        "carts/tux_adventure_gemini_code_test2.pdf"
+        "carts/tux_adventure.pdf"
       ]
     },
     {
@@ -383,9 +383,9 @@
       ]
     },
     {
-      "id": "carstle",
-      "name": "CARSTLE",
-      "desc": "WALLPAPER CARSTLE",
+      "id": "castle",
+      "name": "CASTLE",
+      "desc": "WALLPAPER CASTLE",
       "version": "1.0",
       "author": "GEMINI",
       "created": "2026-06-14",
@@ -393,7 +393,7 @@
       "lang": [],
       "tags": ["WALLPAPER", "ART"],
       "files": [
-        "p16canvas/carstel.p16canvas"
+        "p16canvas/castle.p16canvas"
       ]
     },
     {
@@ -401,7 +401,7 @@
       "name": "FOREST",
       "desc": "WALLPAPER FOREST",
       "version": "1.0",
-      "author": "CHAT GPT",
+      "author": "CHATGPT",
       "created": "2026-06-02",
       "license": "CC0-1.0",
       "lang": [],
@@ -411,7 +411,7 @@
       ]
     },
     {
-      "id": "forest 2",
+      "id": "forest_2",
       "name": "FOREST 2",
       "desc": "WALLPAPER FOREST 2",
       "version": "1.0",
@@ -425,15 +425,15 @@
       ]
     },
     {
-      "id": "wallpaper killerland99",
-      "name": "WALLPAPER KILLERLAND99",
+      "id": "killerland99_wallpaper",
+      "name": "KILLERLAND99",
       "desc": "WALLPAPER KILLERLAND99",
       "version": "1.1",
       "author": "CHATGPT",
       "created": "2026-12-09",
       "license": "CC0-1.0",
       "lang": [],
-      "tags": ["WALLPAPER", "AI"],
+      "tags": ["WALLPAPER", "ART"],
       "files": [
         "p16canvas/killerland99.p16canvas"
       ]
@@ -443,7 +443,7 @@
       "name": "LOVECRAFT",
       "desc": "WALLPAPER LOVECRAFT",
       "version": "1.0",
-      "author": "PROF PLANLOZ",
+      "author": "PROFPLANLOZ",
       "created": "2026-12-03",
       "license": "CC0-1.0",
       "lang": [],
@@ -481,7 +481,7 @@
       ]
     },
     {
-      "id": "sky 1",
+      "id": "sky_1",
       "name": "SKY 1",
       "desc": "WALLPAPER SKY 1",
       "version": "1.0",
@@ -495,7 +495,7 @@
       ]
     },
     {
-      "id": "sky 2",
+      "id": "sky_2",
       "name": "SKY 2",
       "desc": "WALLPAPER SKY 2",
       "version": "1.0",
@@ -533,7 +533,7 @@
       "lang": [],
       "tags": ["ICON", "GARDEN", "FOOD", "ART"],
       "files": [
-        "p16img/appel.p16img"
+        "p16img/apple.p16img"
       ]
     },
     {

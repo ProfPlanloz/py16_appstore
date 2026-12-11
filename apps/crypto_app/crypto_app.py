@@ -14,7 +14,7 @@ APP = {
     "resizable": True,
     "min_w": 140, 
     "min_h": 110,
-    "icon": "crypto.p16img" 
+    "icon": "crypto_app.p16img"
 }
 
 # Cache V2: Da wir nun OHLC Tuple statt einzelner Floats speichern,

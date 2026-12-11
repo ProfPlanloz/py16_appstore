@@ -1,0 +1,3033 @@
+diff --git a/Application-Library-DE.md b/Application-Library-DE.md
+index 73ebade..308fa6d 100644
+--- a/Application-Library-DE.md
++++ b/Application-Library-DE.md
+@@ -2,40 +2,44 @@
+ 
+ [🇬🇧 English](Application-Library) | **🇩🇪 Deutsch**
+ 
++[Startseite](Home-DE) · [Spielebibliothek](Game-Library-DE) · [Inhalte installieren](Installing-Content-DE)
++
+ ---
+ 
+-Der PY16 App Store enthält auch Desktop-Software und praktische Werkzeuge.
++Der App Store enthält 10 Desktop-Anwendungen und 6 Spiele für **PY16OS**. Es sind Python-Plugins: Installiere sie mit der STORE-App oder kopiere sie in den Ordner `apps/` ([Inhalte installieren](Installing-Content-DE)).
++
++## Anwendungen
++
++|  | App | Funktion | Benötigt | Sprache | Dateien |
++| --- | --- | --- | --- | --- | --- |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/b-img_app.png" width="32" alt=""> | **[B-IMG](B-IMG-DE)** | Pixel-Editor für 16×16-Icons, speichert `.p16img` | — | DE | [Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/b-img_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/calendar_app.png" width="32" alt=""> | **CALENDAR** | Monatskalender | — | EN | [Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/calendar_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/canvas256_app.png" width="32" alt=""> | **[CANVAS256](Canvas256-DE)** | Malprogramm für 256×224-Wallpaper (`.p16canvas`) | — | EN | [Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/canvas256_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/crypto_app.png" width="32" alt=""> | **CRYPTO** | Live-Kryptokurse mit Chart | Internet: Binance-API | EN | [Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/crypto_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/exchange_app.png" width="32" alt=""> | **EXCHANGE** | Live-Wechselkurse | Internet: open.er-api.com | EN | [Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/exchange_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/news_app.png" width="32" alt=""> | **NEWS** | RSS-Feedreader | Internet: RSS-Feeds (Standard: tagesschau.de, heise.de) | DE | [Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/news_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/ollama_chat_app.png" width="32" alt=""> | **OLLAMA** | Chat mit einem lokalen KI-Modell | Lokaler Ollama-Server auf `localhost:11434` | EN | [Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/ollama_chat_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/qr_code_generator.png" width="32" alt=""> | **QRCODE** | QR-Codes mit Bildschirmtastatur erstellen | Python-Paket `segno` (`pip install segno`); beim Importieren eines QR-Bildes Upload zu api.qrserver.com | DE | [Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/qr_code_generator) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/sheets_app.png" width="32" alt=""> | **SHEETS** | Tabellenkalkulation für `.csv`-Dateien | — | EN | [Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sheets_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/weather_app.png" width="32" alt=""> | **WEATHER** | Live-Wetter | Internet: wttr.in (sendet den Ortsnamen) | EN | [Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/weather_app) |
+ 
+-## Anwendungen in `apps/`
++Apps mit Internetzugriff senden Anfragen an die oben genannten Dienste. QRCODE erzeugt Codes mit `segno` auf deinem Rechner; nur der Bildimport nutzt den Onlinedienst.
+ 
+-| App | Kategorie | Kurzbeschreibung |
++## Spiele für PY16OS
++
++|  | Spiel | Sprache |
+ | --- | --- | --- |
+-| B-IMG | Grafik / Werkzeug | Grafikprogramm für `.p16img` |
+-| CALENDAR | Anwendung | Kalender |
+-| CANVAS256 | Grafik / Werkzeug | Grafikprogramm für `.p16canvas` |
+-| CRYPTO | Finanzen / live | Live-Kryptokurse |
+-| EXCHANGE | Finanzen / live | Live-Wechselkurse |
+-| NEWS | RSS / live | RSS-Feed-Reader |
+-| OLLAMA | KI / Chat | Ollama-Chat |
+-| QRCODE | Werkzeug | QR-Code-Generator |
+-| SHEETS | Werkzeug | CSV-Tabellenprogramm |
+-| WEATHER | Werkzeug / live | Live-Wetter |
+-
+-## Spiele als Anwendungen in `apps/`
+-
+-- ARKANOID
+-- MAHJONG
+-- MINEN (Minesweeper)
+-- OICHIKABU
+-- SUDOKU
+-- VPOKER
+-
+-## Warum das wichtig ist
+-
+-Das PY16-Ökosystem ist nicht auf Spiele beschränkt. Der App Store verbreitet auch Kreativwerkzeuge, Informationsanwendungen, Hilfsprogramme, Desktop-Anwendungen und Minispiele.
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/arkanoid_app.png" width="32" alt=""> | **[ARKANOID](Arkanoid-DE)** | DE |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/mahjong_app.png" width="32" alt=""> | **[MAHJONG](Mahjong-DE)** | EN |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/minesweeper_app.png" width="32" alt=""> | **[MINEN (Minesweeper)](Minesweeper-DE)** | — |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/oichikabu_app.png" width="32" alt=""> | **[OICHIKABU](Oichi-Kabu-DE)** | EN |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/sudoku_app.png" width="32" alt=""> | **[SUDOKU](Sudoku-DE)** | DE |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/vpoker_app.png" width="32" alt=""> | **[V-POKER](Video-Poker-DE)** | EN |
+ 
+ ## Für Entwickler
+ 
+-Wenn du eine eigene Desktop-Anwendung für PY16OS entwickeln möchtest, siehe [PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE) und das [PY16-Hauptrepository](https://github.com/ProfPlanloz/py16).
++Jede App in `apps/` ist eine einzelne `.py`-Datei mit einem `APP`-Dictionary und den Funktionen `update` und `draw`. Das PY16-Wiki erklärt die Schnittstelle: [Plugin-Schnittstelle](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-Plugins) · [Eine eigene PY16OS-App schreiben](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-App). Die Apps hier eignen sich gut als Vorlage.
++
++[App-Dateien ansehen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps) · [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+-[Anwendungsdateien durchsuchen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps).
++**Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/Application-Library.md b/Application-Library.md
+index 68026b1..701b3fc 100644
+--- a/Application-Library.md
++++ b/Application-Library.md
+@@ -2,40 +2,44 @@
+ 
+ **🇬🇧 English** | [🇩🇪 Deutsch](Application-Library-DE)
+ 
++[Home](Home) · [Game Library](Game-Library) · [Installing content](Installing-Content)
++
+ ---
+ 
+-The PY16 App Store also contains desktop-style software and utilities.
++The App Store contains 10 desktop applications and 6 games for **PY16OS**. They are Python plugins: install them with the STORE app or copy them into the `apps/` folder ([Installing content](Installing-Content)).
++
++## Applications
++
++|  | App | What it does | Needs | Language | Files |
++| --- | --- | --- | --- | --- | --- |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/b-img_app.png" width="32" alt=""> | **[B-IMG](B-IMG)** | Pixel editor for 16×16 icons, saved as `.p16img` | — | DE | [Folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/b-img_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/calendar_app.png" width="32" alt=""> | **CALENDAR** | Month calendar | — | EN | [Folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/calendar_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/canvas256_app.png" width="32" alt=""> | **[CANVAS256](Canvas256)** | Paint program for 256×224 wallpapers (`.p16canvas`) | — | EN | [Folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/canvas256_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/crypto_app.png" width="32" alt=""> | **CRYPTO** | Live crypto prices with chart | Internet: Binance API | EN | [Folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/crypto_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/exchange_app.png" width="32" alt=""> | **EXCHANGE** | Live exchange rates | Internet: open.er-api.com | EN | [Folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/exchange_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/news_app.png" width="32" alt=""> | **NEWS** | RSS feed reader | Internet: RSS feeds (default: tagesschau.de, heise.de) | DE | [Folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/news_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/ollama_chat_app.png" width="32" alt=""> | **OLLAMA** | Chat with a local AI model | Local Ollama server on `localhost:11434` | EN | [Folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/ollama_chat_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/qr_code_generator.png" width="32" alt=""> | **QRCODE** | Create QR codes with an on-screen keyboard | Python package `segno` (`pip install segno`); importing a QR image uploads it to api.qrserver.com | DE | [Folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/qr_code_generator) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/sheets_app.png" width="32" alt=""> | **SHEETS** | Spreadsheet for `.csv` files | — | EN | [Folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sheets_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/weather_app.png" width="32" alt=""> | **WEATHER** | Live weather | Internet: wttr.in (sends the city name) | EN | [Folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/weather_app) |
+ 
+-## Applications in `apps/`
++Apps that use the internet send requests to the services listed above. QRCODE creates codes on your computer with `segno`; only the image import uses the online service.
+ 
+-| App | Category | Short description |
++## Games for PY16OS
++
++|  | Game | Language |
+ | --- | --- | --- |
+-| B-IMG | Graphics / tool | Graphics program for `.p16img` |
+-| CALENDAR | App | Calendar app |
+-| CANVAS256 | Graphics / tool | Graphics program for `.p16canvas` |
+-| CRYPTO | Finance / live | Live crypto prices |
+-| EXCHANGE | Finance / live | Live exchange rates |
+-| NEWS | RSS / live | RSS feed reader |
+-| OLLAMA | AI / chat | Ollama chat app |
+-| QRCODE | Utility | QR code generator |
+-| SHEETS | Utility | CSV / spreadsheet-style tool |
+-| WEATHER | Utility / live | Live weather app |
+-
+-## App-style games in `apps/`
+-
+-- ARKANOID
+-- MAHJONG
+-- MINEN (Minesweeper)
+-- OICHIKABU
+-- SUDOKU
+-- VPOKER
+-
+-## Why this matters
+-
+-The PY16 ecosystem is not limited to games. The App Store also distributes creative tools, information apps, utilities, desktop apps and mini-games.
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/arkanoid_app.png" width="32" alt=""> | **[ARKANOID](Arkanoid)** | DE |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/mahjong_app.png" width="32" alt=""> | **[MAHJONG](Mahjong)** | EN |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/minesweeper_app.png" width="32" alt=""> | **[MINEN (Minesweeper)](Minesweeper)** | — |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/oichikabu_app.png" width="32" alt=""> | **[OICHIKABU](Oichi-Kabu)** | EN |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/sudoku_app.png" width="32" alt=""> | **[SUDOKU](Sudoku)** | DE |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/icons/vpoker_app.png" width="32" alt=""> | **[V-POKER](Video-Poker)** | EN |
+ 
+ ## For developers
+ 
+-To build your own PY16OS desktop app, see [PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps) and the [main PY16 repository](https://github.com/ProfPlanloz/py16).
++Every app in `apps/` is a single `.py` file with an `APP` dictionary and `update` and `draw` functions. The PY16 wiki explains the interface: [Plugin interface](https://github.com/ProfPlanloz/py16/wiki/EN-PY16OS-Plugins) · [Write your own PY16OS app](https://github.com/ProfPlanloz/py16/wiki/EN-PY16OS-App). The apps here are good examples to learn from.
++
++[Browse app files](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps) · [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+-[Browse app files](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps).
++**Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/Arkanoid-DE.md b/Arkanoid-DE.md
+index 3639a68..e36811e 100644
+--- a/Arkanoid-DE.md
++++ b/Arkanoid-DE.md
+@@ -10,17 +10,25 @@
+ 
+ Ein Breakout-Spiel mit Power-ups, endlosen Levels und dauerhaft gespeicherten Highscores.
+ 
+-## Spiel herunterladen
++![ARKANOID in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/arkanoid_app.png)
++
++*Screenshot aus PY16OS.*
+ 
+-**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_add)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.p16img)
++## Spiel herunterladen
+ 
+-Dieses Spiel ist ein PY16OS-Plugin. Verwende die Python-Datei und das zugehörige Icon mit PY16OS; siehe die Desktop-Anleitung.
++Installiere es mit der STORE-App in PY16OS oder kopiere Python-Datei und Icon in den Ordner `apps/` und gib im PY16OS-Terminal `RELOAD` ein: [Inhalte installieren](Installing-Content-DE).
+ 
+-[PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
++**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.p16img)
+ 
+ ## Steuerung
+ 
+-Rechtsklick oder X pausiert das Spiel (laut Quellcode-Kommentar).
++| Eingabe | Aktion |
++| --- | --- |
++| Linke Maustaste (oder Z) im Fenster halten | Das Paddle folgt dem Cursor; das Spiel läuft nur, solange die Taste gehalten wird |
++| Klick | Ball abschießen; nach GAME OVER: neues Spiel |
++| Rechtsklick / X | Pause und weiter (siehe bekanntes Problem) |
++
++**Bekanntes Problem (PY16OS 1.1):** PY16OS gibt Rechtsklick und X-Taste noch nicht an Apps weiter, deshalb funktioniert die Pause derzeit nicht. Die Spieltexte sind standardmäßig deutsch und lassen sich über PY16OS-Sprachdateien übersetzen (Schlüssel `ARKANOID:*`).
+ 
+ ## Spieldetails
+ 
+@@ -28,15 +36,11 @@ Rechtsklick oder X pausiert das Spiel (laut Quellcode-Kommentar).
+ | --- | --- |
+ | Version | 1.0 |
+ | Erstellt (Katalog) | 2026-06-03 |
+-| Spielsprachen | Nicht angegeben |
++| Spielsprachen | DE |
+ | Mitwirkende (Katalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+-[Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Quellcode als Grundlage der Steuerungshinweise](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_add/arkanoid_app.py)
++[Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Quellcode als Grundlage der Steuerungshinweise](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.py)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+ 
+diff --git a/Arkanoid.md b/Arkanoid.md
+index f7e89ba..e7fc990 100644
+--- a/Arkanoid.md
++++ b/Arkanoid.md
+@@ -10,17 +10,25 @@
+ 
+ A brick-breaking game with power-ups, endless levels and persistent high scores.
+ 
+-## Get the game
++![ARKANOID in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/arkanoid_app.png)
++
++*Screenshot taken in PY16OS.*
+ 
+-**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_add)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.p16img)
++## Get the game
+ 
+-This game is a PY16OS plugin. Use the Python file and matching icon with PY16OS; see the desktop guide.
++Install it with the STORE app in PY16OS, or copy the Python file and the icon into the `apps/` folder and type `RELOAD` in the PY16OS terminal: [Installing content](Installing-Content).
+ 
+-[PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps)
++**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.p16img)
+ 
+ ## Controls
+ 
+-Right-click or use X to pause (as documented in the source).
++| Input | Action |
++| --- | --- |
++| Hold left mouse button (or Z) in the window | The paddle follows the cursor; the game only runs while the button is held |
++| Click | Launch the ball; after GAME OVER: new game |
++| Right click / X | Pause and resume (see known issue) |
++
++**Known issue (PY16OS 1.1):** PY16OS does not pass right-clicks and the X key to apps yet, so pausing does not work at the moment. The game texts are German by default and can be translated through PY16OS language files (`ARKANOID:*` keys).
+ 
+ ## Game details
+ 
+@@ -28,15 +36,11 @@ Right-click or use X to pause (as documented in the source).
+ | --- | --- |
+ | Version | 1.0 |
+ | Created (catalog) | 2026-06-03 |
+-| Game languages | Not specified |
++| Game languages | DE |
+ | Credits (catalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+-[Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Source used for controls](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_add/arkanoid_app.py)
++[Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Source used for controls](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/arkanoid_app/arkanoid_app.py)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+ 
+diff --git a/B-IMG-DE.md b/B-IMG-DE.md
+new file mode 100644
+index 0000000..40b7333
+--- /dev/null
++++ b/B-IMG-DE.md
+@@ -0,0 +1,49 @@
++# B-IMG
++
++[🇬🇧 English](B-IMG) | **🇩🇪 Deutsch**
++
++[Startseite](Home-DE) · [Anwendungsbibliothek](Application-Library-DE) · [Icon-Galerie](Icon-Gallery-DE)
++
++---
++
++**Grafik / Werkzeug** · PY16OS-App
++
++Ein Pixel-Editor für Icons. Du zeichnest auf einem 16×16-Raster mit der 16-Farben-Palette von PY16; B-IMG speichert das Bild als 32×32-`.p16img`-Datei, das Icon-Format von PY16OS. Die Beschriftungen sind deutsch.
++
++![B-IMG in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/b-img_app.png)
++
++## App holen
++
++Installiere sie mit dem STORE oder kopiere [`b-img_app.py`](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/b-img_app/b-img_app.py) und das Icon in `apps/`: [Inhalte installieren](Installing-Content-DE).
++
++## Werkzeuge und Schaltflächen
++
++| Schaltfläche | Funktion |
++| --- | --- |
++| ST (STIFT) | Stift |
++| EI (EIMER) | Füllen |
++| RA (RAD) | Radiergummi |
++| PI (PIPETTE) | Farbe aufnehmen |
++| LI / KR / RE | Linie / Kreis / Rechteck |
++| TE (TEXT) | Text mit 3×5-Pixelschrift |
++| + / − | Zoom |
++| SPEICH | Speichern als `apps/bimg_001.p16img`, `bimg_002.p16img`, … |
++| LADEN | Laden: blättert durch die `.p16img`-Dateien in `apps/` |
++| LEER | Bild leeren |
++| UNDO / REDO | Rückgängig / wiederholen |
++
++Um ein Icon aus der [Icon-Galerie](Icon-Gallery-DE) zu bearbeiten, kopiere die `.p16img`-Datei zuerst nach `apps/`; der STORE legt Galerie-Icons in `downloads/` ab.
++
++## Details
++
++| Feld | Angabe |
++| --- | --- |
++| Version | 1.0 |
++| Erstellt (Katalog) | 2026-06-02 |
++| Sprache | DE |
++| Mitwirkende (Katalog) | PROFPLANLOZ / CLAUDE / GEMINI |
++| Lizenz (Katalog) | GPL V3 |
++
++[Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/b-img_app/b-img_app.py) · [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
++
++**Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/B-IMG.md b/B-IMG.md
+new file mode 100644
+index 0000000..854f194
+--- /dev/null
++++ b/B-IMG.md
+@@ -0,0 +1,49 @@
++# B-IMG
++
++**🇬🇧 English** | [🇩🇪 Deutsch](B-IMG-DE)
++
++[Home](Home) · [Application Library](Application-Library) · [Icon Gallery](Icon-Gallery)
++
++---
++
++**Graphics / tool** · PY16OS app
++
++A pixel editor for icons. You draw on a 16×16 grid with the 16-colour PY16 palette; B-IMG saves the image as a 32×32 `.p16img` file, the icon format of PY16OS. The labels are German.
++
++![B-IMG in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/b-img_app.png)
++
++## Get the app
++
++Install it with the STORE or copy [`b-img_app.py`](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/b-img_app/b-img_app.py) and its icon into `apps/`: [Installing content](Installing-Content).
++
++## Tools and buttons
++
++| Button | Function |
++| --- | --- |
++| ST (STIFT) | Pen |
++| EI (EIMER) | Fill |
++| RA (RAD) | Eraser |
++| PI (PIPETTE) | Pick a colour |
++| LI / KR / RE | Line / circle (KREIS) / rectangle (RECHTECK) |
++| TE (TEXT) | Text with a 3×5 pixel font |
++| + / − | Zoom |
++| SPEICH | Save as `apps/bimg_001.p16img`, `bimg_002.p16img`, … |
++| LADEN | Load: steps through the `.p16img` files in `apps/` |
++| LEER | Clear the image |
++| UNDO / REDO | Undo / redo |
++
++To edit an icon from the [Icon Gallery](Icon-Gallery), copy the `.p16img` file into `apps/` first; the STORE puts gallery icons into `downloads/`.
++
++## Details
++
++| Field | Value |
++| --- | --- |
++| Version | 1.0 |
++| Created (catalog) | 2026-06-02 |
++| Language | DE |
++| Credits (catalog) | PROFPLANLOZ / CLAUDE / GEMINI |
++| License (catalog) | GPL V3 |
++
++[Source code](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/b-img_app/b-img_app.py) · [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
++
++**Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/CUP16-DE.md b/CUP16-DE.md
+index ae0c837..e8d24e1 100644
+--- a/CUP16-DE.md
++++ b/CUP16-DE.md
+@@ -8,19 +8,34 @@
+ 
+ **Fußball** · PDF-Cartridge
+ 
+-Ein Fußballspiel als Cartridge für die PY16 Fantasy Console.
++Fußball mit 16 Ländern: Turnier (Gruppenphase, dann K.-o.-Runde), K.-o.-Pokal oder Einzelspiel. 11 gegen 11 in 90-Sekunden-Spielen mit Golden Goal und Elfmeterschießen, drei Schwierigkeitsstufen und unterschiedlich starken Teams. Ein bis vier Spieler an einem Bildschirm mit zwei Tastaturen und bis zu vier Gamepads, gegeneinander oder gemeinsam gegen den Computer.
++
++| Titelbild | Spielszene |
++| :---: | :---: |
++| ![CUP16 – Titelbild](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_title.png) | ![CUP16 – Spielszene](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_play.png) |
++
++*Screenshots aus der PY16-Engine.*
+ 
+ ## Spiel herunterladen
+ 
+ **[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/cup16.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/cup16.pdf)
+ 
+-Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
++Öffne die PDF-Cartridge in der nativen PY16 Fantasy Console oder installiere sie mit der STORE-App in PY16OS ([Inhalte installieren](Installing-Content-DE)). Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
+ 
+-[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player (Kompatibilität nicht geprüft)](https://profplanloz.github.io/py16-web-player/)
++[▶ Im Web Player ausprobieren](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fcup16.pdf) – die Browser-Kompatibilität dieses Spiels ist noch nicht geprüft.
+ 
+ ## Steuerung
+ 
+-Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Cartridge bereitgestellten Hinweise, sofern vorhanden.
++| Eingabe | Aktion |
++| --- | --- |
++| Pfeiltasten | Bewegen / auswählen; im Hauptmenü links/rechts: Schwierigkeit |
++| Z | Schießen (hoch/runter zum Zielen); Elfmeter: schießen |
++| X | Passen / Spieler wechseln; im Hauptmenü: Anzahl Spieler |
++| Shift | Sprinten (begrenzte Ausdauer) |
++| Enter | Bestätigen / Pause |
++| A | Zurück; im Pausenmenü: Turnier verlassen |
++| Tastatur 2 | W A S D bewegen, Q schießen, E passen, Leertaste sprinten |
++| Gamepad | Steuerkreuz/Stick bewegen, A schießen, B passen, LB sprinten, Start = Enter |
+ 
+ ## Spieldetails
+ 
+@@ -32,10 +47,6 @@ Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Ca
+ | Mitwirkende (Katalog) | PROFPLANLOZ / CHATGPT / CLAUDE |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/CUP16.md b/CUP16.md
+index c585f23..e969471 100644
+--- a/CUP16.md
++++ b/CUP16.md
+@@ -8,19 +8,34 @@
+ 
+ **Soccer** · PDF cartridge
+ 
+-A soccer game cartridge for the PY16 Fantasy Console.
++Football with 16 countries: tournament (group stage, then knockout), knockout cup or single match. 11 against 11 in 90-second matches with golden goal and penalty shootouts, three difficulty levels and team strengths. One to four players on one screen with two keyboards and up to four gamepads, against each other or together against the computer.
++
++| Title screen | Gameplay |
++| :---: | :---: |
++| ![CUP16 – Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_title.png) | ![CUP16 – Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_play.png) |
++
++*Screenshots taken in the PY16 engine.*
+ 
+ ## Get the game
+ 
+ **[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/cup16.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/cup16.pdf)
+ 
+-Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
++Open the PDF cartridge in the native PY16 Fantasy Console, or install it with the STORE app in PY16OS ([Installing content](Installing-Content)). The PDF is a cartridge container; an ordinary PDF viewer does not run the game.
+ 
+-[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player (compatibility not tested)](https://profplanloz.github.io/py16-web-player/)
++[▶ Try it in the Web Player](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fcup16.pdf) – browser compatibility has not been checked for this game yet.
+ 
+ ## Controls
+ 
+-Game-specific controls have not yet been verified. See the instructions supplied with the cartridge, if available.
++| Input | Action |
++| --- | --- |
++| Arrow keys | Move / select; main menu left/right: difficulty |
++| Z | Shoot (up/down to aim); penalty: shoot |
++| X | Pass / switch player; main menu: number of players |
++| Shift | Sprint (limited stamina) |
++| Enter | Confirm / pause |
++| A | Back; in the pause menu: leave the tournament |
++| Keyboard 2 | W A S D move, Q shoot, E pass, Space sprint |
++| Gamepad | D-pad/stick move, A shoot, B pass, LB sprint, Start = Enter |
+ 
+ ## Game details
+ 
+@@ -32,10 +47,6 @@ Game-specific controls have not yet been verified. See the instructions supplied
+ | Credits (catalog) | PROFPLANLOZ / CHATGPT / CLAUDE |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/Canvas256-DE.md b/Canvas256-DE.md
+new file mode 100644
+index 0000000..f9ab450
+--- /dev/null
++++ b/Canvas256-DE.md
+@@ -0,0 +1,40 @@
++# CANVAS256
++
++[🇬🇧 English](Canvas256) | **🇩🇪 Deutsch**
++
++[Startseite](Home-DE) · [Anwendungsbibliothek](Application-Library-DE) · [Wallpaper-Galerie](Wallpaper-Gallery-DE)
++
++---
++
++**Grafik / Werkzeug** · PY16OS-App
++
++Ein Malprogramm für bildschirmfüllende Bilder: 256×224 Pixel mit 256-Farben-Palette, gespeichert als `.p16canvas`. Alle Wallpaper in der [Wallpaper-Galerie](Wallpaper-Gallery-DE) nutzen dieses Format.
++
++![CANVAS256 in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/canvas256_app.png)
++
++## App holen
++
++Installiere sie mit dem STORE oder kopiere [`canvas256_app.py`](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/canvas256_app/canvas256_app.py) und das Icon in `apps/`: [Inhalte installieren](Installing-Content-DE).
++
++## Werkzeugleiste
++
++- **Werkzeuge:** Pinsel, Füllen, Linie, Rechteck, Kreis. **P** öffnet die 256-Farben-Palette.
++- **Pinselgröße** 1–4, **Spiegeln** horizontal, vertikal oder beides, und **Zoom**.
++- **SV** speichert `canvas_001.p16canvas`, `canvas_002.p16canvas`, … im Arbeitsverzeichnis.
++- **LD** lädt die neueste `.p16canvas`-Datei im Arbeitsverzeichnis. Wallpaper aus dem STORE landen in `downloads/`; verschiebe eines ins Arbeitsverzeichnis, um es zu öffnen.
++
++Das Fenster lässt sich in der Größe ändern (mindestens 220 × 114 Pixel).
++
++## Details
++
++| Feld | Angabe |
++| --- | --- |
++| Version | 1.0 |
++| Erstellt (Katalog) | 2026-06-02 |
++| Sprache | EN |
++| Mitwirkende (Katalog) | PROFPLANLOZ / CLAUDE / GEMINI |
++| Lizenz (Katalog) | GPL V3 |
++
++[Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/canvas256_app/canvas256_app.py) · [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
++
++**Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/Canvas256.md b/Canvas256.md
+new file mode 100644
+index 0000000..93717c5
+--- /dev/null
++++ b/Canvas256.md
+@@ -0,0 +1,40 @@
++# CANVAS256
++
++**🇬🇧 English** | [🇩🇪 Deutsch](Canvas256-DE)
++
++[Home](Home) · [Application Library](Application-Library) · [Wallpaper Gallery](Wallpaper-Gallery)
++
++---
++
++**Graphics / tool** · PY16OS app
++
++A paint program for full-screen pictures: 256×224 pixels with a 256-colour palette, saved as `.p16canvas`. All wallpapers in the [Wallpaper Gallery](Wallpaper-Gallery) use this format.
++
++![CANVAS256 in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/canvas256_app.png)
++
++## Get the app
++
++Install it with the STORE or copy [`canvas256_app.py`](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/canvas256_app/canvas256_app.py) and its icon into `apps/`: [Installing content](Installing-Content).
++
++## Toolbar
++
++- **Tools:** brush, fill, line, rectangle, circle. **P** opens the 256-colour palette.
++- **Brush size** 1–4, **mirror** horizontally, vertically or both, and **zoom**.
++- **SV** saves `canvas_001.p16canvas`, `canvas_002.p16canvas`, … in the working directory.
++- **LD** loads the newest `.p16canvas` file in the working directory. Wallpapers from the STORE land in `downloads/`; move one into the working directory to open it.
++
++The window is resizable (at least 220 × 114 pixels).
++
++## Details
++
++| Field | Value |
++| --- | --- |
++| Version | 1.0 |
++| Created (catalog) | 2026-06-02 |
++| Language | EN |
++| Credits (catalog) | PROFPLANLOZ / CLAUDE / GEMINI |
++| License (catalog) | GPL V3 |
++
++[Source code](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/canvas256_app/canvas256_app.py) · [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
++
++**Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/Chess-Sunfish-DE.md b/Chess-Sunfish-DE.md
+index 59eda73..2469231 100644
+--- a/Chess-Sunfish-DE.md
++++ b/Chess-Sunfish-DE.md
+@@ -8,19 +8,32 @@
+ 
+ **Schach** · PDF-Cartridge
+ 
+-Eine Schach-Cartridge, die unter dem Namen Sunfish im Katalog geführt wird.
++Ein vollständiges Schachspiel für PY16: Spiele gegen die eingebaute KI, die auf Thomas Ahles Sunfish-Engine basiert, oder mit zwei Gamepads gegen eine zweite Person. Mit Schachuhr, Speicherfunktion und einstellbaren Farben.
++
++| Titelbild | Spielszene |
++| :---: | :---: |
++| ![PY16 Chess / Sunfish – Titelbild](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16chess_sunfish_title.png) | ![PY16 Chess / Sunfish – Spielszene](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16chess_sunfish_play.png) |
++
++*Screenshots aus der PY16-Engine.*
+ 
+ ## Spiel herunterladen
+ 
+ **[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16chess_sunfish.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16chess_sunfish.pdf)
+ 
+-Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
++Öffne die PDF-Cartridge in der nativen PY16 Fantasy Console oder installiere sie mit der STORE-App in PY16OS ([Inhalte installieren](Installing-Content-DE)). Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
+ 
+-[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player (Kompatibilität nicht geprüft)](https://profplanloz.github.io/py16-web-player/)
++[▶ Im Web Player ausprobieren](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fpy16chess_sunfish.pdf) – die Browser-Kompatibilität dieses Spiels ist noch nicht geprüft.
+ 
+ ## Steuerung
+ 
+-Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Cartridge bereitgestellten Hinweise, sofern vorhanden.
++| Eingabe | Aktion |
++| --- | --- |
++| Pfeiltasten / Steuerkreuz | Cursor bewegen |
++| Z / A-Taste | Figur wählen / Zug ausführen |
++| Maus, Linksklick | Zeigen und klicken |
++| S / A (Tastatur) | Partie speichern / laden |
++| X | Zug zurücknehmen |
++| Leertaste / Select | Zurück ins Menü / Partie abbrechen |
+ 
+ ## Spieldetails
+ 
+@@ -34,10 +47,6 @@ Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Ca
+ 
+ [GPL-Lizenztext im Repository](https://github.com/ProfPlanloz/py16_appstore/blob/main/license/LICENSE_GPL_V3.txt)
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/Chess-Sunfish.md b/Chess-Sunfish.md
+index bfd8bb3..4de44b9 100644
+--- a/Chess-Sunfish.md
++++ b/Chess-Sunfish.md
+@@ -8,19 +8,32 @@
+ 
+ **Chess** · PDF cartridge
+ 
+-A chess cartridge catalogued under the Sunfish name.
++A complete chess game for PY16: play against the built-in AI, based on Thomas Ahle's Sunfish engine, or against a friend with two gamepads. With chess clock, save system and customizable colours.
++
++| Title screen | Gameplay |
++| :---: | :---: |
++| ![PY16 Chess / Sunfish – Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16chess_sunfish_title.png) | ![PY16 Chess / Sunfish – Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16chess_sunfish_play.png) |
++
++*Screenshots taken in the PY16 engine.*
+ 
+ ## Get the game
+ 
+ **[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16chess_sunfish.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16chess_sunfish.pdf)
+ 
+-Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
++Open the PDF cartridge in the native PY16 Fantasy Console, or install it with the STORE app in PY16OS ([Installing content](Installing-Content)). The PDF is a cartridge container; an ordinary PDF viewer does not run the game.
+ 
+-[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player (compatibility not tested)](https://profplanloz.github.io/py16-web-player/)
++[▶ Try it in the Web Player](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fpy16chess_sunfish.pdf) – browser compatibility has not been checked for this game yet.
+ 
+ ## Controls
+ 
+-Game-specific controls have not yet been verified. See the instructions supplied with the cartridge, if available.
++| Input | Action |
++| --- | --- |
++| Arrow keys / D-pad | Move the cursor |
++| Z / A button | Select a piece / make the move |
++| Mouse, left click | Point and click |
++| S / A (keyboard) | Save / load the game |
++| X | Undo |
++| Space / Select | Back to the menu / cancel the game |
+ 
+ ## Game details
+ 
+@@ -32,11 +45,7 @@ Game-specific controls have not yet been verified. See the instructions supplied
+ | Credits (catalog) | THOMAS AHLE / PROFPLANLOZ / CLAUDE / GEMINI |
+ | License (catalog) | GPL V3 |
+ 
+-[GPL license text in repository](https://github.com/ProfPlanloz/py16_appstore/blob/main/license/LICENSE_GPL_V3.txt)
+-
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
++[GPL license text in the repository](https://github.com/ProfPlanloz/py16_appstore/blob/main/license/LICENSE_GPL_V3.txt)
+ 
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+diff --git a/Contributing-Content-DE.md b/Contributing-Content-DE.md
+index 653a25e..cd6d62a 100644
+--- a/Contributing-Content-DE.md
++++ b/Contributing-Content-DE.md
+@@ -4,58 +4,63 @@
+ 
+ ---
+ 
+-Diese Seite beschreibt, wie neue Inhalte zum PY16 App Store hinzugefügt werden.
++Diese Seite beschreibt, wie neue Inhalte in den PY16 App Store kommen.
+ 
+ ## Typischer Ablauf
+ 
+-1. Erstelle oder exportiere den Inhalt.
+-2. Speichere ihn im passenden Repository-Ordner.
+-3. Ergänze oder aktualisiere den Eintrag in `index.json`.
+-4. Füge bei Bedarf Screenshots oder GIFs hinzu.
+-5. Aktualisiere bei wichtigen Inhalten das englische und deutsche Wiki.
++1. **Inhalt erstellen oder exportieren.** Fülle bei einer Cartridge den `@manual`-Block mit `@description`, `@controls` und `@credits` ([Cartridges & PDF](https://github.com/ProfPlanloz/py16/wiki/DE-Cartridges)); die Wiki-Seiten übernehmen Beschreibung und Steuerung von dort.
++2. **Im passenden Ordner ablegen** (Tabelle unten). Dateinamen klein und ohne Leerzeichen; jeder Dateiname darf im Repository nur einmal vorkommen.
++3. **Eintrag in `index.json` ergänzen**, nach der [Index-Spezifikation](Index-Specification-DE) und ihrer Checkliste.
++4. **Einmal mit dem STORE installieren**, damit sicher alle Pfade stimmen.
++5. **Vorschauen ergänzen** (Tabelle unten).
++6. **Wiki-Seite anlegen** auf Englisch und Deutsch, wenn es ein Spiel oder eine App ist.
+ 
+-## Empfohlene Ordnerstruktur
++## Ordner
+ 
+-| Inhaltstyp | Speicherort |
++| Inhaltstyp | Ablageort |
+ | --- | --- |
+ | Spiel oder Cartridge | `carts/` |
+-| PY16OS-Anwendung | `apps/<app-name>/` |
+-| Hintergrundbild / Canvas-Grafik | `p16canvas/` |
++| PY16OS-App | `apps/<app-name>/` mit `.py` und `.p16img` |
++| Wallpaper / Canvas-Grafik | `p16canvas/` |
+ | Icon | `p16img/` |
+ | Animation | `p16mov/`, `p16sheet/` |
+-| Screenshots (Vorschlag) | `screenshots/<entry-id>/` |
+ 
+-## Empfohlene Medien
++## Vorschauen
+ 
+-- Screenshots des Titelbildschirms
+-- Gameplay-Screenshots
+-- Animierte GIFs
+-- Optionale Videolinks
++| Inhalt | Datei | Größe |
++| --- | --- | --- |
++| Cartridge | `previews/games/<id>_title.png` und `<id>_play.png` | 512 × 448 (2 × Bildschirm) |
++| PY16OS-Spiel | `previews/games/<id>.png` | 512 × 448, Desktop mit App-Fenster |
++| App-Icon | `previews/apps/icons/<id>.png` | 128 × 128 (4 × das 32 × 32-Icon) |
++| Wallpaper / Icon / Animation | `previews/canvas/`, `previews/icons/`, `previews/animations/` | wie in den Galerien |
++
++Mache Screenshots in PY16 oder nimm ein GIF auf (siehe Aufnahme im PY16-Wiki) und vergrößere Pixelgrafik ohne Glättung. Binde Bilder über Raw-Links von GitHub ein, damit sie in README und Wiki funktionieren, zum Beispiel `https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_play.png`.
+ 
+ ## Vorlage für eine Spieleseite
+ 
+ ```markdown
+-# Spieltitel
++# Game Title
++
++**🇬🇧 English** | [🇩🇪 Deutsch](Game-Title-DE)
+ 
+-Kurzbeschreibung.
++**Genre** · PDF cartridge
+ 
+-![Titelbildschirm](RAW_IMAGE_URL)
++Short description, based on @description in the cartridge.
+ 
+-## Download
+-- [PDF-Cartridge](LINK)
++| Title screen | Gameplay |
++| :---: | :---: |
++| ![Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/<id>_title.png) | ![Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/<id>_play.png) |
+ 
+-## Genre
+-Genre eintragen.
++## Get the game
++Download link · "Try it in the Web Player" link
+ 
+-## Lizenz
+-Lizenz eintragen.
++## Controls
++Table from @controls in the cartridge.
+ 
+-## Hinweise
+-Steuerung, Entwicklungshinweise oder Videolinks.
++## Game details
++Version, created, languages, credits, license (from index.json)
+ ```
+ 
+ ## Beide Sprachen pflegen
+ 
+-Verwende `Page-Name.md` für Englisch und `Page-Name-DE.md` für Deutsch. Verlinke beide Seiten am Anfang miteinander und achte darauf, dass Navigationslinks zur jeweiligen Sprachversion führen. Dateipfade, Screenshots, Versionen und Lizenzangaben sollten übereinstimmen. Screenshots können gemeinsam verwendet werden.
+-
+-Dieses Wiki ist ein lebendiger Katalog: Eine klare Struktur und einige gut präsentierte Seiten sind ein guter Ausgangspunkt.
++Verwende `Seitenname.md` für Englisch und `Seitenname-DE.md` für Deutsch. Verlinke das Seitenpaar oben und lass die Navigation auf die passende Sprache zeigen. Halte Dateipfade, Screenshots, Versionen und Lizenzangaben einheitlich; Screenshots können gemeinsam genutzt werden.
+diff --git a/Contributing-Content.md b/Contributing-Content.md
+index 7995138..ebb3b87 100644
+--- a/Contributing-Content.md
++++ b/Contributing-Content.md
+@@ -4,58 +4,63 @@
+ 
+ ---
+ 
+-This page describes a workflow for adding new content to the PY16 App Store.
++This page describes how to add new content to the PY16 App Store.
+ 
+ ## Typical workflow
+ 
+-1. Create or export the content.
+-2. Store it in the appropriate repository folder.
+-3. Add or update the entry in `index.json`.
+-4. Optionally add screenshots or GIFs.
+-5. Update the Wiki in English and German if the content is featured.
++1. **Create or export the content.** For a cartridge, fill in the `@manual` block with `@description`, `@controls` and `@credits` ([Cartridges & PDF](https://github.com/ProfPlanloz/py16/wiki/EN-Cartridges)); the wiki pages take their description and controls from there.
++2. **Store it in the right folder** (table below). Use lowercase file names without spaces; file names must be unique across the repository.
++3. **Add an entry to `index.json`** following the [Index Specification](Index-Specification) and its checklist.
++4. **Install it once with the STORE** to make sure every path works.
++5. **Add previews** (table below).
++6. **Add a wiki page** in English and German if the content is a game or app.
+ 
+-## Suggested folder usage
++## Folders
+ 
+ | Content type | Location |
+ | --- | --- |
+ | Game or cartridge | `carts/` |
+-| PY16OS app | `apps/<app-name>/` |
++| PY16OS app | `apps/<app-name>/` with `.py` and `.p16img` |
+ | Wallpaper / canvas art | `p16canvas/` |
+ | Icon | `p16img/` |
+ | Animation | `p16mov/`, `p16sheet/` |
+-| Screenshots (suggested) | `screenshots/<entry-id>/` |
+ 
+-## Suggested media additions
++## Previews
+ 
+-- Title screenshots
+-- Gameplay screenshots
+-- Animated GIFs
+-- Optional video links
++| Content | File | Size |
++| --- | --- | --- |
++| Cartridge | `previews/games/<id>_title.png` and `<id>_play.png` | 512 × 448 (2 × screen) |
++| PY16OS game | `previews/games/<id>.png` | 512 × 448, desktop with the app window |
++| App icon | `previews/apps/icons/<id>.png` | 128 × 128 (4 × the 32 × 32 icon) |
++| Wallpaper / icon / animation | `previews/canvas/`, `previews/icons/`, `previews/animations/` | as in the galleries |
+ 
+-## Suggested game page template
++Take screenshots in PY16 or record a GIF (see Recording in the PY16 wiki) and scale pixel art up without smoothing. Reference images with raw GitHub links so they work in the README and the wiki, for example `https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_play.png`.
++
++## Game page template
+ 
+ ```markdown
+ # Game Title
+ 
+-Short description.
++**🇬🇧 English** | [🇩🇪 Deutsch](Game-Title-DE)
++
++**Genre** · PDF cartridge
+ 
+-![Title Screen](RAW_IMAGE_URL)
++Short description, based on @description in the cartridge.
+ 
+-## Download
+-- [PDF cartridge](LINK)
++| Title screen | Gameplay |
++| :---: | :---: |
++| ![Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/<id>_title.png) | ![Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/<id>_play.png) |
+ 
+-## Genre
+-Genre goes here.
++## Get the game
++Download link · "Try it in the Web Player" link
+ 
+-## License
+-License goes here.
++## Controls
++Table from @controls in the cartridge.
+ 
+-## Notes
+-Controls, development notes or video links.
++## Game details
++Version, created, languages, credits, license (from index.json)
+ ```
+ 
+ ## Maintaining both languages
+ 
+-Use `Page-Name.md` for English and `Page-Name-DE.md` for German. Add links between the pair at the top and ensure navigation points to the appropriate language. Keep file paths, screenshots, versions and license information consistent. Screenshots can be shared.
+-
+-This Wiki is a living catalog: a clear structure and a few well-presented pages are a good starting point.
++Use `Page-Name.md` for English and `Page-Name-DE.md` for German. Link the pair at the top and make navigation point to the matching language. Keep file paths, screenshots, versions and license information consistent; screenshots can be shared.
+diff --git a/File-Types-and-Formats-DE.md b/File-Types-and-Formats-DE.md
+index e55eb68..616b288 100644
+--- a/File-Types-and-Formats-DE.md
++++ b/File-Types-and-Formats-DE.md
+@@ -29,8 +29,12 @@ Der App Store enthält unterschiedliche Dateitypen aus dem PY16-Ökosystem.
+ | `p16mov/` | Bewegungs- und Animationsdateien |
+ | `p16sheet/` | Sheet-basierte Animationen |
+ | `license/` | Lizenzdateien |
+-| `previews/` | Vorschaubilder |
++| `previews/` | Vorschaubilder: `games/` (Spiele-Screenshots), `apps/` (App-Screenshots und Icons), `canvas/`, `icons/`, `animations/` |
++
++## Auf deinem PY16
++
++Die STORE-App legt Apps in `apps/` ab und alles andere in `downloads/`: [Inhalte installieren](Installing-Content-DE).
+ 
+ ## Weiterführende Dokumentation
+ 
+-Das [PY16-Hauptprojekt](https://github.com/ProfPlanloz/py16) enthält die Dokumentation der Laufzeitumgebung und Kurzanleitungen zu den Dateiformaten.
++Das PY16-Wiki beschreibt die Formate im Detail: [Asset-Formate](https://github.com/ProfPlanloz/py16/wiki/DE-Asset-Formate) · [Cartridge-Spezifikation](https://github.com/ProfPlanloz/py16/wiki/DE-Cartridge-Format) · [PDF-Format](https://github.com/ProfPlanloz/py16/wiki/DE-PDF-Format). Das [PY16-Hauptprojekt](https://github.com/ProfPlanloz/py16) enthält außerdem Kurzanleitungen zu den Formaten.
+diff --git a/File-Types-and-Formats.md b/File-Types-and-Formats.md
+index e19c477..58f2ce4 100644
+--- a/File-Types-and-Formats.md
++++ b/File-Types-and-Formats.md
+@@ -29,8 +29,12 @@ The App Store includes several content types used across the PY16 ecosystem.
+ | `p16mov/` | Motion / animation files |
+ | `p16sheet/` | Sheet-based animations |
+ | `license/` | License-related files |
+-| `previews/` | Preview images |
++| `previews/` | Preview images: `games/` (game screenshots), `apps/` (app screenshots and icons), `canvas/`, `icons/`, `animations/` |
++
++## On your PY16
++
++The STORE app puts apps into `apps/` and everything else into `downloads/`: [Installing content](Installing-Content).
+ 
+ ## Related documentation
+ 
+-The [main PY16 project](https://github.com/ProfPlanloz/py16) contains runtime documentation and format-oriented cheat sheets.
++The PY16 wiki describes the formats in detail: [Asset formats](https://github.com/ProfPlanloz/py16/wiki/EN-Asset-Formats) · [Cartridge specification](https://github.com/ProfPlanloz/py16/wiki/EN-Cartridge-Format) · [PDF format](https://github.com/ProfPlanloz/py16/wiki/EN-PDF-Format). The [main PY16 project](https://github.com/ProfPlanloz/py16) also contains format cheat sheets.
+diff --git a/Game-Library-DE.md b/Game-Library-DE.md
+index 730b691..4eacc7e 100644
+--- a/Game-Library-DE.md
++++ b/Game-Library-DE.md
+@@ -2,57 +2,53 @@
+ 
+ [🇬🇧 English](Game-Library) | **🇩🇪 Deutsch**
+ 
+-[Startseite](Home-DE) · [Erste Schritte](Getting-Started-DE) · [Anwendungsbibliothek](Application-Library-DE)
++[Startseite](Home-DE) · [Erste Schritte](Getting-Started-DE) · [Anwendungsbibliothek](Application-Library-DE) · [Inhalte installieren](Installing-Content-DE)
+ 
+ ---
+ 
+ **Entdecke 13 Spiele: 7 PDF-Cartridges und 6 PY16OS-Desktop-Spiele.**
+ 
+-Wähle einen Titel für Details, Download und verfügbare Steuerungshinweise. Der Sprachwechsel ändert die Wiki-Sprache, nicht die Sprache des Spiels.
++Jede Spieleseite zeigt Screenshots, die Steuerung aus dem Handbuch der Cartridge, Download und Details. Der Sprachwechsel ändert die Wiki-Sprache, nicht die Sprache des Spiels.
+ 
+ ## 🎮 PDF-Cartridges
+ 
+-Für die native PY16 Fantasy Console. Die Browser-Kompatibilität einzelner Titel ist nicht geprüft.
++Für die native PY16 Fantasy Console. Jede Seite hat außerdem einen Link zum Ausprobieren im Web Player; die Browser-Kompatibilität ist noch nicht für jedes Spiel geprüft.
+ 
+-| Spiel | Genre | Sprachen | Download |
+-| --- | --- | --- | --- |
+-| **[PY16 Casino](PY16-Casino-DE)** | Casino-Sammlung | EN, DE, ES, PT, RO | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16casino.pdf) |
+-| **[Killerland99](Killerland99-DE)** | Twin-Stick-Shooter / Horror | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/killerland99.pdf) |
+-| **[MicroCity 16](MicroCity-16-DE)** | Stadtsimulation | EN, DE | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/microcity_16.pdf) |
+-| **[PY16 Backgammon](PY16-Backgammon-DE)** | Brettspiel | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16_backgammon.pdf) |
+-| **[Tux Adventure](Tux-Adventure-DE)** | Jump ’n’ Run | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/tux_adventure_gemini_code_test2.pdf) |
+-| **[CUP16](CUP16-DE)** | Fußball | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/cup16.pdf) |
+-| **[PY16 Chess / Sunfish](Chess-Sunfish-DE)** | Schach | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16chess_sunfish.pdf) |
++|  | Spiel | Genre | Sprachen | Download |
++| --- | --- | --- | --- | --- |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16casino_title.png" width="128" alt="PY16 Casino"> | **[PY16 Casino](PY16-Casino-DE)** | Casino-Sammlung | EN, DE, ES, PT, RO | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16casino.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_title.png" width="128" alt="Killerland99"> | **[Killerland99](Killerland99-DE)** | Twin-Stick-Shooter / Horror | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/killerland99.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/microcity_16_title.png" width="128" alt="MicroCity 16"> | **[MicroCity 16](MicroCity-16-DE)** | Stadtsimulation | EN, DE | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/microcity_16.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16_backgammon_title.png" width="128" alt="PY16 Backgammon"> | **[PY16 Backgammon](PY16-Backgammon-DE)** | Brettspiel | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16_backgammon.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/tux_adventure_title.png" width="128" alt="Tux Adventure"> | **[Tux Adventure](Tux-Adventure-DE)** | Jump ’n’ Run | EN, DE | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/tux_adventure.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_title.png" width="128" alt="CUP16"> | **[CUP16](CUP16-DE)** | Fußball | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/cup16.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16chess_sunfish_title.png" width="128" alt="PY16 Chess / Sunfish"> | **[PY16 Chess / Sunfish](Chess-Sunfish-DE)** | Schach | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16chess_sunfish.pdf) |
+ 
+ ## 🖥️ PY16OS-Spiele
+ 
+-Desktop-Spiele als Python-Plugins mit passenden Icons.
++Desktop-Spiele als Python-Plugins mit passenden Icons. Installation mit der STORE-App oder von Hand: [Inhalte installieren](Installing-Content-DE).
+ 
+-| Spiel | Genre | Sprachen | Dateien |
+-| --- | --- | --- | --- |
+-| **[ARKANOID](Arkanoid-DE)** | Arcade / Breakout | — | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_add) |
+-| **[MAHJONG](Mahjong-DE)** | Steinrätsel | EN | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/mahjong_app) |
+-| **[MINEN (Minesweeper)](Minesweeper-DE)** | Logikrätsel | — | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/minesweeper_app) |
+-| **[OICHIKABU](Oichi-Kabu-DE)** | Kartenspiel | — | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/oichikabu_app) |
+-| **[SUDOKU](Sudoku-DE)** | Zahlenrätsel | EN | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sudoku_app) |
+-| **[VPOKER / V-POKER](Video-Poker-DE)** | Kartenspiel | EN | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app) |
++|  | Spiel | Genre | Sprachen | Dateien |
++| --- | --- | --- | --- | --- |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/arkanoid_app.png" width="128" alt="ARKANOID"> | **[ARKANOID](Arkanoid-DE)** | Arcade / Breakout | DE | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/mahjong_app.png" width="128" alt="MAHJONG"> | **[MAHJONG](Mahjong-DE)** | Steinrätsel | EN | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/mahjong_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/minesweeper_app.png" width="128" alt="MINEN (Minesweeper)"> | **[MINEN (Minesweeper)](Minesweeper-DE)** | Logikrätsel | — | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/minesweeper_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/oichikabu_app.png" width="128" alt="OICHIKABU"> | **[OICHIKABU](Oichi-Kabu-DE)** | Kartenspiel | EN | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/oichikabu_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/sudoku_app.png" width="128" alt="SUDOKU"> | **[SUDOKU](Sudoku-DE)** | Zahlenrätsel | DE | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sudoku_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/vpoker_app.png" width="128" alt="V-POKER"> | **[V-POKER](Video-Poker-DE)** | Kartenspiel | EN | [App-Ordner](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app) |
+ 
+-— = im Index nicht angegeben.
++— = sprachneutral, das Spiel zeigt nur Zahlen und Kürzel.
+ 
+ ## ⚙️ System-Cartridges
+ 
+-Diese stehen separat, da es sich um Systemsoftware statt Spiele handelt.
++Diese Einträge stehen getrennt, weil sie Systemsoftware und keine Spiele sind.
+ 
+ | Titel | Zweck | Download |
+ | --- | --- | --- |
+-| Boot Cart | System / Launcher | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/boot_cart.pdf) |
++| Boot Cart | System / Starter | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/boot_cart.pdf) |
+ | [PY16OS](PY16OS-and-Desktop-Apps-DE) | Desktop-Umgebung mit Fenstern | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16os.pdf) |
+ 
+-## Spielen und entdecken
+-
+-[PY16 installieren](https://github.com/ProfPlanloz/py16) · [Web Player öffnen](https://profplanloz.github.io/py16-web-player/) · [Wallpaper-Galerie](Wallpaper-Gallery-DE)
+-
+-Cartridges und Python-Apps enthalten ausführbaren Code. Verwende ausschließlich vertrauenswürdige Software.
++**Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+ 
+ ---
+ 
+diff --git a/Game-Library.md b/Game-Library.md
+index c366982..634fdfe 100644
+--- a/Game-Library.md
++++ b/Game-Library.md
+@@ -2,42 +2,42 @@
+ 
+ **🇬🇧 English** | [🇩🇪 Deutsch](Game-Library-DE)
+ 
+-[Home](Home) · [Getting Started](Getting-Started) · [Application Library](Application-Library)
++[Home](Home) · [Getting Started](Getting-Started) · [Application Library](Application-Library) · [Installing content](Installing-Content)
+ 
+ ---
+ 
+ **Explore 13 games: 7 PDF cartridges and 6 PY16OS desktop games.**
+ 
+-Choose a title for its details, download and available control information. The language switch changes the wiki, not the language of the game.
++Each game page shows screenshots, the controls from the cartridge's own manual, the download and details. The language switch changes the wiki, not the language of the game.
+ 
+ ## 🎮 PDF cartridges
+ 
+-For the native PY16 Fantasy Console. Browser compatibility is not verified for individual titles.
++For the native PY16 Fantasy Console. Each page also links to the Web Player; browser compatibility has not been checked for every game yet.
+ 
+-| Game | Genre | Languages | Download |
+-| --- | --- | --- | --- |
+-| **[PY16 Casino](PY16-Casino)** | Casino collection | EN, DE, ES, PT, RO | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16casino.pdf) |
+-| **[Killerland99](Killerland99)** | Twin-stick shooter / horror | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/killerland99.pdf) |
+-| **[MicroCity 16](MicroCity-16)** | City simulation | EN, DE | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/microcity_16.pdf) |
+-| **[PY16 Backgammon](PY16-Backgammon)** | Board game | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16_backgammon.pdf) |
+-| **[Tux Adventure](Tux-Adventure)** | Platformer | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/tux_adventure_gemini_code_test2.pdf) |
+-| **[CUP16](CUP16)** | Soccer | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/cup16.pdf) |
+-| **[PY16 Chess / Sunfish](Chess-Sunfish)** | Chess | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16chess_sunfish.pdf) |
++|  | Game | Genre | Languages | Download |
++| --- | --- | --- | --- | --- |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16casino_title.png" width="128" alt="PY16 Casino"> | **[PY16 Casino](PY16-Casino)** | Casino collection | EN, DE, ES, PT, RO | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16casino.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_title.png" width="128" alt="Killerland99"> | **[Killerland99](Killerland99)** | Twin-stick shooter / horror | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/killerland99.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/microcity_16_title.png" width="128" alt="MicroCity 16"> | **[MicroCity 16](MicroCity-16)** | City simulation | EN, DE | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/microcity_16.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16_backgammon_title.png" width="128" alt="PY16 Backgammon"> | **[PY16 Backgammon](PY16-Backgammon)** | Board game | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16_backgammon.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/tux_adventure_title.png" width="128" alt="Tux Adventure"> | **[Tux Adventure](Tux-Adventure)** | Platformer | EN, DE | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/tux_adventure.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_title.png" width="128" alt="CUP16"> | **[CUP16](CUP16)** | Soccer | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/cup16.pdf) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16chess_sunfish_title.png" width="128" alt="PY16 Chess / Sunfish"> | **[PY16 Chess / Sunfish](Chess-Sunfish)** | Chess | EN | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16chess_sunfish.pdf) |
+ 
+ ## 🖥️ PY16OS games
+ 
+-Desktop games distributed as Python plugins with matching icons.
++Desktop games distributed as Python plugins with matching icons. Install them with the STORE app or by hand: [Installing content](Installing-Content).
+ 
+-| Game | Genre | Languages | Files |
+-| --- | --- | --- | --- |
+-| **[ARKANOID](Arkanoid)** | Arcade / brick breaker | — | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_add) |
+-| **[MAHJONG](Mahjong)** | Tile puzzle | EN | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/mahjong_app) |
+-| **[MINEN (Minesweeper)](Minesweeper)** | Logic puzzle | — | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/minesweeper_app) |
+-| **[OICHIKABU](Oichi-Kabu)** | Card game | — | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/oichikabu_app) |
+-| **[SUDOKU](Sudoku)** | Number puzzle | EN | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sudoku_app) |
+-| **[VPOKER / V-POKER](Video-Poker)** | Card game | EN | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app) |
++|  | Game | Genre | Languages | Files |
++| --- | --- | --- | --- | --- |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/arkanoid_app.png" width="128" alt="ARKANOID"> | **[ARKANOID](Arkanoid)** | Arcade / brick breaker | DE | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/arkanoid_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/mahjong_app.png" width="128" alt="MAHJONG"> | **[MAHJONG](Mahjong)** | Tile puzzle | EN | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/mahjong_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/minesweeper_app.png" width="128" alt="MINEN (Minesweeper)"> | **[MINEN (Minesweeper)](Minesweeper)** | Logic puzzle | — | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/minesweeper_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/oichikabu_app.png" width="128" alt="OICHIKABU"> | **[OICHIKABU](Oichi-Kabu)** | Card game | EN | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/oichikabu_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/sudoku_app.png" width="128" alt="SUDOKU"> | **[SUDOKU](Sudoku)** | Number puzzle | DE | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sudoku_app) |
++| <img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/vpoker_app.png" width="128" alt="V-POKER"> | **[V-POKER](Video-Poker)** | Card game | EN | [App folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app) |
+ 
+-— = not specified in the index.
++— = language-neutral, the game only shows numbers and abbreviations.
+ 
+ ## ⚙️ System cartridges
+ 
+@@ -48,11 +48,7 @@ These are listed separately because they are system software rather than games.
+ | Boot Cart | System / launcher | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/boot_cart.pdf) |
+ | [PY16OS](PY16OS-and-Desktop-Apps) | Windowed desktop environment | [PDF](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16os.pdf) |
+ 
+-## Play and discover
+-
+-[Install PY16](https://github.com/ProfPlanloz/py16) · [Open Web Player](https://profplanloz.github.io/py16-web-player/) · [Wallpaper Gallery](Wallpaper-Gallery)
+-
+-Cartridges and Python apps contain executable code. Only run software from trusted sources.
++**Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+ 
+ ---
+ 
+diff --git a/Getting-Started-DE.md b/Getting-Started-DE.md
+index ba9e344..48e2254 100644
+--- a/Getting-Started-DE.md
++++ b/Getting-Started-DE.md
+@@ -4,36 +4,35 @@
+ 
+ ---
+ 
+-Dieses Wiki dokumentiert die Inhalte des **PY16 App Store**.
++Der **PY16 App Store** ist die Bibliothek für Spiele, Apps und Assets der PY16 Fantasy Console und von PY16OS. Dieses Wiki beschreibt jeden Eintrag und wie du ihn nutzt.
+ 
+ ## Was der App Store enthält
+ 
+-- Spiele und Cartridges in `carts/`
+-- PY16OS-Anwendungen in `apps/`
+-- Canvas-Grafiken in `p16canvas/`
+-- Icons in `p16img/`
+-- Animationen in `p16mov/` und `p16sheet/`
+-- Den Katalogindex in `index.json`
++- 9 PDF-Cartridges in `carts/`: 7 Spiele, die Boot Cart und PY16OS
++- 16 PY16OS-Apps in `apps/`: 10 Anwendungen und 6 Spiele
++- 11 Wallpaper in `p16canvas/`, 11 Icons in `p16img/`, 2 Animationen in `p16mov/` und `p16sheet/`
++- Screenshots und Vorschauen in `previews/`
++- Den Katalog [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+-## So verwendest du die Inhalte
++## Drei Wege zum Start
+ 
+ ### 1. Eine Cartridge spielen
+ 
+-Installiere die [PY16 Fantasy Console](https://github.com/ProfPlanloz/py16#installation), lade eine Cartridge aus der [Bibliothek](https://github.com/ProfPlanloz/py16_appstore/tree/main/carts) herunter und öffne sie in PY16. PDF-Cartridges enthalten eingebetteten Spielcode und können Titelgrafiken und Anleitungen enthalten. Kompatible Spiele lassen sich auch mit dem [PY16 Web Player](https://profplanloz.github.io/py16-web-player/) spielen; nicht alle Cartridges und Desktop-Anwendungen werden im Browser unterstützt.
++[Installiere PY16](https://github.com/ProfPlanloz/py16/wiki/DE-Installation), wähle ein Spiel in der [Spielebibliothek](Game-Library-DE), lade die PDF herunter und lade sie in PY16 ([Cartridges & PDF](https://github.com/ProfPlanloz/py16/wiki/DE-Cartridges)). Jede Spieleseite hat außerdem einen Link, um das Spiel ohne Installation im [Web Player](https://profplanloz.github.io/py16-web-player/) auszuprobieren; nicht jedes Spiel läuft im Browser.
+ 
+-### 2. PY16OS-Anwendungen verwenden
++### 2. PY16OS nutzen
+ 
+-Im Ordner `apps/` liegen Anwendungen für PY16OS. Sie sind im Index erfasst und eignen sich als Beispiele für eigene Desktop-Programme. Siehe [PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE).
++Lade die [PY16OS-Cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16os.pdf) herunter und starte sie in PY16. Mit der STORE-App installierst du Apps und Spiele per Klick: [Inhalte installieren](Installing-Content-DE). Das [PY16OS-Handbuch](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-Handbuch) im PY16-Wiki erklärt den Desktop.
+ 
+-### 3. Assets weiterverwenden
++### 3. Assets wiederverwenden
+ 
+-Entdecke Hintergrundbilder (`.p16canvas`), Icons (`.p16img`) und Animationen (`.p16mov`, `.p16sheet`). Prüfe vor der Weiterverwendung die angegebene Lizenz.
++Stöbere in den [Wallpapern](Wallpaper-Gallery-DE), [Icons](Icon-Gallery-DE) und [Animationen](Animation-Gallery-DE) und bearbeite sie mit [CANVAS256](Canvas256-DE) oder [B-IMG](B-IMG-DE). Prüfe vor der Weiterverwendung die angegebene Lizenz.
+ 
+-**Sicherheit:** Die native PY16-Konsole führt Cartridges nicht in einer Sandbox aus. Cartridges und Python-Anwendungen enthalten ausführbaren Code; verwende nur Software aus vertrauenswürdigen Quellen.
++**Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+ 
+ ## Empfohlene nächste Seiten
+ 
+-- [Spielebibliothek](Game-Library-DE)
+-- [Anwendungsbibliothek](Application-Library-DE)
++- [Inhalte installieren](Installing-Content-DE)
++- [Spielebibliothek](Game-Library-DE) · [Anwendungsbibliothek](Application-Library-DE)
+ - [PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
+-- [Dateitypen und Formate](File-Types-and-Formats-DE)
++- [PY16-Wiki](https://github.com/ProfPlanloz/py16/wiki): Handbuch zur Konsole, zu PY16OS und zur Spieleentwicklung
+diff --git a/Getting-Started.md b/Getting-Started.md
+index 0fe380f..c86d7cd 100644
+--- a/Getting-Started.md
++++ b/Getting-Started.md
+@@ -4,36 +4,35 @@
+ 
+ ---
+ 
+-This Wiki documents the content of the **PY16 App Store** repository.
++The **PY16 App Store** is the library of games, apps and assets for the PY16 Fantasy Console and PY16OS. This wiki describes every entry and how to use it.
+ 
+ ## What the App Store contains
+ 
+-- Games and cartridges in `carts/`
+-- PY16OS apps in `apps/`
+-- Canvas artworks in `p16canvas/`
+-- Icons in `p16img/`
+-- Animations in `p16mov/` and `p16sheet/`
+-- The catalog index in `index.json`
++- 9 PDF cartridges in `carts/`: 7 games, the Boot Cart and PY16OS
++- 16 PY16OS apps in `apps/`: 10 applications and 6 games
++- 11 wallpapers in `p16canvas/`, 11 icons in `p16img/`, 2 animations in `p16mov/` and `p16sheet/`
++- Screenshots and previews in `previews/`
++- The catalog [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+-## How to use the content
++## Three ways to start
+ 
+ ### 1. Play a cartridge
+ 
+-Install the [PY16 Fantasy Console](https://github.com/ProfPlanloz/py16#installation), download a cartridge from the [library](https://github.com/ProfPlanloz/py16_appstore/tree/main/carts), and open it in PY16. PDF cartridges contain embedded game code and may include cover art and instructions. Compatible games can also be played using the [PY16 Web Player](https://profplanloz.github.io/py16-web-player/); not all cartridges or desktop applications are supported in the browser.
++[Install PY16](https://github.com/ProfPlanloz/py16/wiki/EN-Installation), pick a game in the [Game Library](Game-Library), download the PDF and load it in PY16 ([Cartridges & PDF](https://github.com/ProfPlanloz/py16/wiki/EN-Cartridges)). Each game page also has a link to try the game in the [Web Player](https://profplanloz.github.io/py16-web-player/) without installing anything; not every game runs in the browser.
+ 
+-### 2. Use PY16OS applications
++### 2. Use PY16OS
+ 
+-The `apps/` directory contains applications intended for PY16OS. They are cataloged in the index and can be used as examples for developing your own desktop apps. See [PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps).
++Download the [PY16OS cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16os.pdf) and start it in PY16. Add the STORE app to install apps and games with one click: [Installing content](Installing-Content). The [PY16OS guide](https://github.com/ProfPlanloz/py16/wiki/EN-PY16OS-Guide) in the PY16 wiki explains the desktop.
+ 
+ ### 3. Reuse assets
+ 
+-Explore wallpapers (`.p16canvas`), icons (`.p16img`) and animations (`.p16mov`, `.p16sheet`). Check the declared license before reuse.
++Browse the [wallpapers](Wallpaper-Gallery), [icons](Icon-Gallery) and [animations](Animation-Gallery) and edit them with [CANVAS256](Canvas256) or [B-IMG](B-IMG). Check the declared license before reuse.
+ 
+-**Security:** Native PY16 does not sandbox cartridges. Cartridges and Python apps contain executable code; only run software from trusted sources.
++**Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+ 
+ ## Recommended next pages
+ 
+-- [Game Library](Game-Library)
+-- [Application Library](Application-Library)
++- [Installing content](Installing-Content)
++- [Game Library](Game-Library) · [Application Library](Application-Library)
+ - [PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps)
+-- [File Types and Formats](File-Types-and-Formats)
++- [PY16 wiki](https://github.com/ProfPlanloz/py16/wiki): manual for the console, PY16OS and game development
+diff --git a/Home-DE.md b/Home-DE.md
+index ce5c383..3927230 100644
+--- a/Home-DE.md
++++ b/Home-DE.md
+@@ -8,7 +8,7 @@
+ 
+ Willkommen in der Inhaltsbibliothek für die **PY16 Fantasy Console** und **PY16OS**. Entdecke spielbare PDF-Cartridges, Desktop-Anwendungen und kreative Assets für das PY16-Ökosystem.
+ 
+-**[Erste Schritte](Getting-Started-DE)** · **[Web Player öffnen](https://profplanloz.github.io/py16-web-player/)** · [App-Store-Repository](https://github.com/ProfPlanloz/py16_appstore)
++**[Erste Schritte](Getting-Started-DE)** · **[Inhalte installieren](Installing-Content-DE)** · **[Web Player öffnen](https://profplanloz.github.io/py16-web-player/)** · [App-Store-Repository](https://github.com/ProfPlanloz/py16_appstore)
+ 
+ Der Web Player unterstützt kompatible Cartridges; nicht alle Spiele oder Desktop-Anwendungen laufen im Browser.
+ 
+@@ -26,19 +26,13 @@ Der Web Player unterstützt kompatible Cartridges; nicht alle Spiele oder Deskto
+ 
+ ## Ausgewählte Spiele
+ 
+-Entdecke sechs ausgewählte Titel und ihre individuellen Spieleseiten.
++Sechs ausgewählte Titel; jede Spieleseite hat Screenshots, Steuerung und Download.
+ 
+-| [PY16 Casino](PY16-Casino-DE) | [Killerland99](Killerland99-DE) |
+-| :--- | :--- |
+-| Casino-Sammlung · fünf Spiele und Erfolge | Horror-Twin-Stick-Shooter |
+-
+-| [MicroCity 16](MicroCity-16-DE) | [PY16 Backgammon](PY16-Backgammon-DE) |
+-| :--- | :--- |
+-| Städtebau-Simulation | Klassisches Brettspiel |
+-
+-| [Tux Adventure](Tux-Adventure-DE) | [CUP16](CUP16-DE) |
+-| :--- | :--- |
+-| Jump-and-Run-Abenteuer | Fußball |
++| | |
++| :---: | :---: |
++| [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16casino_play.png" width="240" alt="PY16 Casino">](PY16-Casino-DE)<br>**[PY16 Casino](PY16-Casino-DE)**<br>Casino-Sammlung · fünf Spiele | [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_play.png" width="240" alt="Killerland99">](Killerland99-DE)<br>**[Killerland99](Killerland99-DE)**<br>Horror-Twin-Stick-Shooter |
++| [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/microcity_16_play.png" width="240" alt="MicroCity 16">](MicroCity-16-DE)<br>**[MicroCity 16](MicroCity-16-DE)**<br>Städtebau-Simulation | [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16_backgammon_play.png" width="240" alt="PY16 Backgammon">](PY16-Backgammon-DE)<br>**[PY16 Backgammon](PY16-Backgammon-DE)**<br>Klassisches Brettspiel |
++| [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/tux_adventure_play.png" width="240" alt="Tux Adventure">](Tux-Adventure-DE)<br>**[Tux Adventure](Tux-Adventure-DE)**<br>Jump-’n’-Run-Abenteuer | [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_play.png" width="240" alt="CUP16">](CUP16-DE)<br>**[CUP16](CUP16-DE)**<br>Fußball für bis zu vier Spieler |
+ 
+ **[Zur Spielebibliothek →](Game-Library-DE)**
+ 
+@@ -57,7 +51,7 @@ Eine Auswahl originaler PY16-Canvas-Grafiken aus dem App Store. Klicke auf ein B
+ 
+ Entdecke die Desktop-Umgebung mit Fenstern sowie Grafikprogramme, Kalender, CSV-Werkzeuge, Netzwerk-Anwendungen und Spiele.
+ 
+-[Über PY16OS](PY16OS-and-Desktop-Apps-DE) · [Anwendungen ansehen](Application-Library-DE)
++[Über PY16OS](PY16OS-and-Desktop-Apps-DE) · [Anwendungen ansehen](Application-Library-DE) · [Inhalte installieren](Installing-Content-DE)
+ 
+ ---
+ 
+@@ -69,27 +63,6 @@ Entwickle eigene Spiele, Anwendungen und Grafiken und erfahre, wie der Katalog a
+ - [Index-Spezifikation](Index-Specification-DE) · [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ - [Eigene Inhalte beitragen](Contributing-Content-DE)
+ 
+-<details>
+-<summary>Vorschlag für die Medienverwaltung</summary>
+-
+-Speichere Bilder beispielsweise wie unten gezeigt im Repository. Die Pfade sind Beispiele für zukünftige Screenshots, keine bereits vorhandenen Bilder. Über Raw-GitHub-Links lassen sich dieselben Medien in README und Wiki verwenden.
+-
+-```text
+-screenshots/
+-├── py16casino/
+-│   ├── title.png
+-│   ├── gameplay.png
+-│   └── gameplay.gif
+-├── killerland99/
+-├── microcity_16/
+-└── py16os/
+-```
+-
+-```markdown
+-![PY16 Casino Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/screenshots/py16casino/gameplay.png)
+-```
+-
+-</details>
+ 
+ ## Das PY16-Ökosystem
+ 
+@@ -99,6 +72,7 @@ screenshots/
+ | [PY16 Studio](https://github.com/ProfPlanloz/py16_studio) | Kreativ- und Entwicklungswerkzeuge |
+ | [PY16 Web Player](https://profplanloz.github.io/py16-web-player/) | Kompatible Cartridges im Browser spielen |
+ | [PY16 App Store](https://github.com/ProfPlanloz/py16_appstore) | Spiele, Anwendungen und Assets |
++| [PY16-Wiki](https://github.com/ProfPlanloz/py16/wiki) | Handbuch zur Konsole, zu PY16OS und zur Spieleentwicklung |
+ 
+ **Sicherheit:** Native PY16-Cartridges und Python-Anwendungen enthalten ausführbaren Code und werden von der nativen Konsole nicht in einer Sandbox ausgeführt. Verwende nur Inhalte aus vertrauenswürdigen Quellen.
+ 
+diff --git a/Home.md b/Home.md
+index 0c2b029..3c7ee9b 100644
+--- a/Home.md
++++ b/Home.md
+@@ -8,7 +8,7 @@
+ 
+ Welcome to the content library for the **PY16 Fantasy Console** and **PY16OS**. Discover playable PDF cartridges, desktop applications and creative assets for the PY16 ecosystem.
+ 
+-**[Getting started](Getting-Started)** · **[Open Web Player](https://profplanloz.github.io/py16-web-player/)** · [App Store repository](https://github.com/ProfPlanloz/py16_appstore)
++**[Getting started](Getting-Started)** · **[Installing content](Installing-Content)** · **[Open Web Player](https://profplanloz.github.io/py16-web-player/)** · [App Store repository](https://github.com/ProfPlanloz/py16_appstore)
+ 
+ The Web Player supports compatible cartridges; not all games or desktop applications run in the browser.
+ 
+@@ -26,19 +26,13 @@ The Web Player supports compatible cartridges; not all games or desktop applicat
+ 
+ ## Featured games
+ 
+-Explore six featured titles and their individual game pages.
++Six featured titles; every game page has screenshots, controls and a download.
+ 
+-| [PY16 Casino](PY16-Casino) | [Killerland99](Killerland99) |
+-| :--- | :--- |
+-| Casino collection · five games and achievements | Horror twin-stick shooter |
+-
+-| [MicroCity 16](MicroCity-16) | [PY16 Backgammon](PY16-Backgammon) |
+-| :--- | :--- |
+-| City-building simulation | Classic board game |
+-
+-| [Tux Adventure](Tux-Adventure) | [CUP16](CUP16) |
+-| :--- | :--- |
+-| Platform adventure | Soccer |
++| | |
++| :---: | :---: |
++| [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16casino_play.png" width="240" alt="PY16 Casino">](PY16-Casino)<br>**[PY16 Casino](PY16-Casino)**<br>Casino collection · five games | [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_play.png" width="240" alt="Killerland99">](Killerland99)<br>**[Killerland99](Killerland99)**<br>Horror twin-stick shooter |
++| [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/microcity_16_play.png" width="240" alt="MicroCity 16">](MicroCity-16)<br>**[MicroCity 16](MicroCity-16)**<br>City-building simulation | [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16_backgammon_play.png" width="240" alt="PY16 Backgammon">](PY16-Backgammon)<br>**[PY16 Backgammon](PY16-Backgammon)**<br>Classic board game |
++| [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/tux_adventure_play.png" width="240" alt="Tux Adventure">](Tux-Adventure)<br>**[Tux Adventure](Tux-Adventure)**<br>Platform adventure | [<img src="https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/cup16_play.png" width="240" alt="CUP16">](CUP16)<br>**[CUP16](CUP16)**<br>Soccer for up to four players |
+ 
+ **[Browse the game library →](Game-Library)**
+ 
+@@ -57,7 +51,7 @@ A selection of original PY16 canvas artworks from the App Store. Click an image
+ 
+ Discover the windowed desktop environment and its graphics programs, calendar, CSV tools, network utilities and games.
+ 
+-[About PY16OS](PY16OS-and-Desktop-Apps) · [Browse applications](Application-Library)
++[About PY16OS](PY16OS-and-Desktop-Apps) · [Browse applications](Application-Library) · [Installing content](Installing-Content)
+ 
+ ---
+ 
+@@ -69,27 +63,6 @@ Build your own games, applications and artwork, and learn how the catalog is org
+ - [Index specification](Index-Specification) · [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ - [Contributing content](Contributing-Content)
+ 
+-<details>
+-<summary>Suggested media workflow</summary>
+-
+-Store images in the repository, for example as shown below. The paths are examples for future screenshots, not existing images. Use raw GitHub links to reuse media in the README and Wiki.
+-
+-```text
+-screenshots/
+-├── py16casino/
+-│   ├── title.png
+-│   ├── gameplay.png
+-│   └── gameplay.gif
+-├── killerland99/
+-├── microcity_16/
+-└── py16os/
+-```
+-
+-```markdown
+-![PY16 Casino Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/screenshots/py16casino/gameplay.png)
+-```
+-
+-</details>
+ 
+ ## The PY16 ecosystem
+ 
+@@ -99,6 +72,7 @@ screenshots/
+ | [PY16 Studio](https://github.com/ProfPlanloz/py16_studio) | Creative and development tools |
+ | [PY16 Web Player](https://profplanloz.github.io/py16-web-player/) | Play compatible cartridges in the browser |
+ | [PY16 App Store](https://github.com/ProfPlanloz/py16_appstore) | Games, apps and assets |
++| [PY16 Wiki](https://github.com/ProfPlanloz/py16/wiki) | Manual for the console, PY16OS and game development |
+ 
+ **Security:** Native PY16 cartridges and Python applications contain executable code and are not sandboxed by the native console. Only run content from trusted sources.
+ 
+diff --git a/Icon-Gallery-DE.md b/Icon-Gallery-DE.md
+index 7fadbed..1334d59 100644
+--- a/Icon-Gallery-DE.md
++++ b/Icon-Gallery-DE.md
+@@ -12,10 +12,10 @@ Entdecke elf originale Icons für PY16OS. Die PNG-Vorschauen wurden aus den nati
+ 
+ | APPLE | CHEFHAT | DATASTORAGE |
+ | :---: | :---: | :---: |
+-| [![Apfel](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/appel.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/appel.png) | [![Kochmütze](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png) | [![Datenspeicher](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png) |
++| [![Apfel](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/apple.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/apple.png) | [![Kochmütze](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png) | [![Datenspeicher](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png) |
+ | Apfel | Kochmütze | Datenspeicher |
+-| [Original laden](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/appel.p16img) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/appel.p16img) | [Original laden](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/chefhat.p16img) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/chefhat.p16img) | [Original laden](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/data_%20storage.p16img) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/data_%20storage.p16img) |
+-| [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/appel.png) | [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png) | [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png) |
++| [Original laden](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/apple.p16img) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/apple.p16img) | [Original laden](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/chefhat.p16img) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/chefhat.p16img) | [Original laden](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/data_storage.p16img) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/data_storage.p16img) |
++| [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/apple.png) | [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png) | [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png) |
+ 
+ | DRESS1 | HEART | MONSTER |
+ | :---: | :---: | :---: |
+diff --git a/Icon-Gallery.md b/Icon-Gallery.md
+index 4983cc6..a2f5d88 100644
+--- a/Icon-Gallery.md
++++ b/Icon-Gallery.md
+@@ -12,10 +12,10 @@ Explore eleven original PY16OS icons. PNG previews are rendered from the native
+ 
+ | APPLE | CHEFHAT | DATASTORAGE |
+ | :---: | :---: | :---: |
+-| [![Apple](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/appel.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/appel.png) | [![Chef hat](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png) | [![Data storage](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png) |
++| [![Apple](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/apple.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/apple.png) | [![Chef hat](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png) | [![Data storage](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png) |
+ | Apple | Chef hat | Data storage |
+-| [Download original](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/appel.p16img) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/appel.p16img) | [Download original](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/chefhat.p16img) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/chefhat.p16img) | [Download original](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/data_%20storage.p16img) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/data_%20storage.p16img) |
+-| [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/appel.png) | [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png) | [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png) |
++| [Download original](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/apple.p16img) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/apple.p16img) | [Download original](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/chefhat.p16img) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/chefhat.p16img) | [Download original](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16img/data_storage.p16img) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16img/data_storage.p16img) |
++| [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/apple.png) | [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/chefhat.png) | [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/icons/data_storage.png) |
+ 
+ | DRESS1 | HEART | MONSTER |
+ | :---: | :---: | :---: |
+diff --git a/Index-Specification-DE.md b/Index-Specification-DE.md
+index eac432b..9d3f183 100644
+--- a/Index-Specification-DE.md
++++ b/Index-Specification-DE.md
+@@ -4,39 +4,53 @@
+ 
+ ---
+ 
+-Die Datei [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) ist der zentrale Katalog des PY16 App Store.
++Die Datei [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) ist der zentrale Katalog des PY16 App Store. Die [STORE-App](Installing-Content-DE) in PY16OS liest sie direkt von GitHub. Deshalb muss jeder Eintrag stimmen: Ein falscher Pfad in `files` lässt die Installation scheitern.
+ 
+-## Zweck
++## Aufbau eines Eintrags
+ 
+-Sie definiert die sichtbaren Einträge und Metadaten für Spiele, Anwendungen und Assets. Die Einträge liegen im Array `apps`.
++Die Einträge liegen im Array `apps`. `_comment` am Anfang ignoriert der STORE.
+ 
+-## Aufbau eines Eintrags
++| Feld | Pflicht | Beschreibung | Anzeige im STORE |
++| --- | --- | --- | --- |
++| `id` | ja | Stabile, eindeutige Kennung: klein, ohne Leerzeichen, z. B. `microcity_16` | — |
++| `name` | ja | Anzeigename | Liste |
++| `desc` | ja | Kurzbeschreibung | Liste, Infokarte |
++| `version` | ja | Version, wie sie im Spiel selbst steht | Infokarte |
++| `author` | ja | Mitwirkende, getrennt durch ` / ` | Infokarte (BY) |
++| `created` | ja | Datum `JJJJ-MM-TT` | Infokarte (DATE) |
++| `license` | ja | Angegebene Lizenz, z. B. `GPL V3`, `CC0-1.0` | Infokarte |
++| `lang` | ja | Sprachen der Oberfläche, z. B. `["EN", "DE"]`; `[]` bei sprachneutralen Inhalten | Infokarte |
++| `tags` | ja | Siehe Tag-Regeln unten | Infokarte |
++| `files` | ja | Pfade im Repository, exakt so geschrieben wie dort | Infokarte, Installation |
++| `downloads` | nein | Feste Downloadzahl, falls es keine Zählung aus GitHub-Releases gibt | Infokarte |
++
++## Was der STORE mit `files` macht
++
++- **Typ und Filter** ergeben sich aus den Dateiendungen, nicht aus den Tags: `.py` → APP, `.pdf`/`.p16` → CART, `.p16img` → IMG, `.p16canvas` → CANVAS, `.p16mov` → MOV, `.p16sheet` → SHEET. Der erste Treffer in dieser Reihenfolge gilt; eine App mit `.py` und `.p16img` zählt also als APP.
++- **Icon:** die erste `.p16img` in `files`. Einträge ohne eigenes Icon bekommen ein Typ-Icon.
++- **Zielordner:** `.py`-Dateien und `.p16img`-Dateien aus `apps/` landen im lokalen Ordner `apps/`, alles andere in `downloads/`. Dabei bleibt nur der Dateiname erhalten; Dateinamen müssen im ganzen Katalog eindeutig sein.
++- **Installiert:** Ein Eintrag gilt als installiert, wenn alle Zieldateien lokal vorhanden sind.
++- **Downloadzahlen:** Enthält ein GitHub-Release eine Datei mit demselben Namen, lädt der STORE diese herunter und zeigt ihre Downloadzahl.
++
++## Tags
+ 
+-| Feld | Beschreibung |
+-| --- | --- |
+-| `id` | Stabile eindeutige Kennung |
+-| `name` | Anzeigename |
+-| `desc` | Kurzbeschreibung |
+-| `version` | Version |
+-| `author` | Autor / Mitwirkende |
+-| `created` | Erstellungsdatum |
+-| `license` | Angegebene Lizenz |
+-| `lang` | Liste unterstützter Sprachen |
+-| `tags` | Liste der Kategorien und Schlagwörter |
+-| `files` | Liste der Dateipfade im Repository |
++1. **Typ** zuerst, genau einer: `GAME`, `APP`, `SYSTEM`, `WALLPAPER`, `ICON`, `ANIMATION`.
++2. **Format** bei Software: `CART` (PDF-Cartridge) oder `PLUGIN` (PY16OS-App).
++3. **Themen** danach: Großbuchstaben, Bindestrich statt Leerzeichen. `NET` markiert Apps mit Internetzugriff.
++
++Verwendete Themen: `AI`, `ARCADE`, `ART`, `BACKGAMMON`, `BOARD`, `CARDS`, `CASINO`, `CHAT`, `CHESS`, `CITY`, `CSV`, `DESKTOP`, `DRESS`, `FINANCE`, `FOOD`, `GARDEN`, `GRAPHICS`, `HORROR`, `KITCHEN`, `LAUNCHER`, `LIVE`, `NET`, `OS`, `PLATFORMER`, `PRODUCTIVITY`, `PUZZLE`, `QR`, `RSS`, `SHOOTER`, `SIMULATION`, `SOCCER`, `SPORT`, `TECH`, `TOOL`, `WEATHER`.
+ 
+ ## Beispiel
+ 
+ ```json
+ {
+-  "_comment": "Illustrative catalog structure",
+   "apps": [
+     {
+       "id": "microcity_16",
+       "name": "MICROCITY_16",
+       "desc": "SIMULATION",
+-      "version": "1.0",
+-      "author": "PROFPLANLOZ/ CHATGPT",
++      "version": "2.5.1",
++      "author": "PROFPLANLOZ / CHATGPT",
+       "created": "2025-12-06",
+       "license": "GPL V3",
+       "lang": [
+@@ -44,6 +58,7 @@ Sie definiert die sichtbaren Einträge und Metadaten für Spiele, Anwendungen un
+         "DE"
+       ],
+       "tags": [
++        "GAME",
+         "CART",
+         "SIMULATION",
+         "CITY"
+@@ -56,17 +71,11 @@ Sie definiert die sichtbaren Einträge und Metadaten für Spiele, Anwendungen un
+ }
+ ```
+ 
+-## Aktuelle Rolle des Index
+-
+-Der Index macht aus dem Repository eine strukturierte Softwarebibliothek. Er ermöglicht Listenansichten, Filter, Launcher-Integration, Katalogansichten und eine einheitliche Dokumentation.
+-
+-## Empfohlene Pflegeregeln
+-
+-1. Verwende stabile, eindeutige `id`-Werte.
+-2. Halte `desc` kurz und verständlich.
+-3. Verwende einheitliche Tags.
+-4. Achte auf korrekte Pfade in `files`.
+-5. Ergänze den Index bei neuen Inhalten.
+-6. Prüfe Lizenz- und Sprachangaben anhand der tatsächlichen Inhalte.
++## Checkliste für einen neuen Eintrag
+ 
+-Ein zusätzliches Feld für deutsche Beschreibungen wäre nach einer Kompatibilitätsprüfung denkbar. Für dieses Wiki sind keine Änderungen am Index nötig.
++1. `id` ist eindeutig, klein geschrieben und ohne Leerzeichen.
++2. Jeder Pfad in `files` existiert im Repository; achte auf Groß- und Kleinschreibung und Leerzeichen.
++3. `version` und `lang` stimmen mit dem überein, was das Spiel zeigt.
++4. Die Tags folgen den Regeln oben.
++5. Den Eintrag einmal mit dem STORE installieren.
++6. Screenshots und eine Wiki-Seite ergänzen, siehe [Eigene Inhalte beitragen](Contributing-Content-DE).
+diff --git a/Index-Specification.md b/Index-Specification.md
+index 41db87b..4fdd25a 100644
+--- a/Index-Specification.md
++++ b/Index-Specification.md
+@@ -4,39 +4,53 @@
+ 
+ ---
+ 
+-The file [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) is the central catalog of the PY16 App Store.
++The file [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) is the central catalog of the PY16 App Store. The [STORE app](Installing-Content) in PY16OS reads it directly from GitHub, so every entry has to be correct: a wrong path in `files` makes the installation fail.
+ 
+-## Purpose
++## Entry structure
+ 
+-It defines the visible entries and metadata for games, applications and assets. Entries are stored in the `apps` array.
++Entries are stored in the `apps` array. `_comment` at the top is ignored by the STORE.
+ 
+-## Entry structure
++| Field | Required | Description | Shown in the STORE |
++| --- | --- | --- | --- |
++| `id` | yes | Stable unique identifier: lowercase, no spaces, e.g. `microcity_16` | — |
++| `name` | yes | Display name | list |
++| `desc` | yes | Short description | list, info card |
++| `version` | yes | Version as shown in the game itself | info card |
++| `author` | yes | Credits, separated by ` / ` | info card (BY) |
++| `created` | yes | Date `YYYY-MM-DD` | info card (DATE) |
++| `license` | yes | Declared license, e.g. `GPL V3`, `CC0-1.0` | info card |
++| `lang` | yes | UI languages, e.g. `["EN", "DE"]`; `[]` for language-neutral content | info card |
++| `tags` | yes | See the tag rules below | info card |
++| `files` | yes | Repository paths, spelled exactly as in the repository | info card, install |
++| `downloads` | no | Static download count, used when no GitHub release count exists | info card |
++
++## What the STORE does with `files`
++
++- **Type and filter** come from the file extensions, not from the tags: `.py` → APP, `.pdf`/`.p16` → CART, `.p16img` → IMG, `.p16canvas` → CANVAS, `.p16mov` → MOV, `.p16sheet` → SHEET. The first match in this order wins, so an app with `.py` and `.p16img` counts as APP.
++- **Icon:** the first `.p16img` in `files`. Entries without one get a type icon.
++- **Target folder:** `.py` files and `.p16img` files from `apps/` go to the local `apps/` folder, everything else to `downloads/`. Only the file name is kept, so file names must be unique across the catalog.
++- **Installed:** an entry counts as installed when all its target files exist locally.
++- **Download counts:** if a GitHub release contains an asset with the same file name, the STORE downloads that asset and shows its download count.
++
++## Tags
+ 
+-| Field | Description |
+-| --- | --- |
+-| `id` | Stable unique identifier |
+-| `name` | Display name |
+-| `desc` | Short description |
+-| `version` | Version |
+-| `author` | Author / credits |
+-| `created` | Creation date |
+-| `license` | Declared license |
+-| `lang` | List of supported languages |
+-| `tags` | List of categories and tags |
+-| `files` | List of repository file paths |
++1. **Type** first, exactly one: `GAME`, `APP`, `SYSTEM`, `WALLPAPER`, `ICON`, `ANIMATION`.
++2. **Format** for software: `CART` (PDF cartridge) or `PLUGIN` (PY16OS app).
++3. **Topics** after that: uppercase, hyphen instead of spaces. `NET` marks apps that use the internet.
++
++Topics in use: `AI`, `ARCADE`, `ART`, `BACKGAMMON`, `BOARD`, `CARDS`, `CASINO`, `CHAT`, `CHESS`, `CITY`, `CSV`, `DESKTOP`, `DRESS`, `FINANCE`, `FOOD`, `GARDEN`, `GRAPHICS`, `HORROR`, `KITCHEN`, `LAUNCHER`, `LIVE`, `NET`, `OS`, `PLATFORMER`, `PRODUCTIVITY`, `PUZZLE`, `QR`, `RSS`, `SHOOTER`, `SIMULATION`, `SOCCER`, `SPORT`, `TECH`, `TOOL`, `WEATHER`.
+ 
+ ## Example
+ 
+ ```json
+ {
+-  "_comment": "Illustrative catalog structure",
+   "apps": [
+     {
+       "id": "microcity_16",
+       "name": "MICROCITY_16",
+       "desc": "SIMULATION",
+-      "version": "1.0",
+-      "author": "PROFPLANLOZ/ CHATGPT",
++      "version": "2.5.1",
++      "author": "PROFPLANLOZ / CHATGPT",
+       "created": "2025-12-06",
+       "license": "GPL V3",
+       "lang": [
+@@ -44,6 +58,7 @@ It defines the visible entries and metadata for games, applications and assets.
+         "DE"
+       ],
+       "tags": [
++        "GAME",
+         "CART",
+         "SIMULATION",
+         "CITY"
+@@ -56,17 +71,11 @@ It defines the visible entries and metadata for games, applications and assets.
+ }
+ ```
+ 
+-## Current role of the index
+-
+-The index makes the repository a structured software library rather than a file dump. It supports listings, filtering, launcher integration, catalog views and consistent documentation.
+-
+-## Suggested maintenance rules
+-
+-1. Use stable, unique `id` values.
+-2. Keep `desc` short and clear.
+-3. Use consistent tags.
+-4. Keep `files` paths accurate.
+-5. Add entries when new content is added.
+-6. Verify licenses and language metadata against the actual content.
++## Checklist for a new entry
+ 
+-A future bilingual description field could be added after checking runtime compatibility; this Wiki does not require any changes to the index.
++1. `id` is unique, lowercase and has no spaces.
++2. Every path in `files` exists in the repository; check upper and lower case and spaces.
++3. `version` and `lang` match what the game shows.
++4. Tags follow the rules above.
++5. Install the entry once with the STORE.
++6. Add screenshots and a wiki page, see [Contributing content](Contributing-Content).
+diff --git a/Installing-Content-DE.md b/Installing-Content-DE.md
+new file mode 100644
+index 0000000..47df5fc
+--- /dev/null
++++ b/Installing-Content-DE.md
+@@ -0,0 +1,44 @@
++# Inhalte installieren
++
++[🇬🇧 English](Installing-Content) | **🇩🇪 Deutsch**
++
++[Startseite](Home-DE) · [Erste Schritte](Getting-Started-DE) · [Anwendungsbibliothek](Application-Library-DE)
++
++---
++
++Spiele, Apps und Assets aus dem App Store kommen auf zwei Wegen auf deinen PY16: mit der **STORE**-App in PY16OS oder indem du die Dateien selbst herunterlädst.
++
++## Mit der STORE-App in PY16OS
++
++| Katalog | Eintragsdetails |
++| :---: | :---: |
++| ![STORE: Liste](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/store_list.png) | ![STORE: Infokarte](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/store_info.png) |
++
++Der STORE liest den App-Store-Katalog [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) und installiert einen Eintrag mit einem Klick.
++
++1. **STORE holen.** Kopiere [`apps/appstore.py`](https://github.com/ProfPlanloz/py16/blob/main/apps/appstore.py) aus dem PY16-Repository in den Ordner `apps/` im Arbeitsverzeichnis, aus dem du PY16 startest. Für die Dateityp-Icons kopiere zusätzlich den Ordner [`apps/appstore/`](https://github.com/ProfPlanloz/py16/tree/main/apps/appstore). Der STORE selbst steht nicht im Katalog.
++2. **Laden.** Starte PY16OS oder gib im PY16OS-Terminal (CMD) `RELOAD` ein. Das STORE-Icon erscheint auf dem Desktop.
++3. **Stöbern.** Der STORE lädt den Katalog und zeigt, wie viele Einträge er gefunden hat. `<<` und `>>` wechseln den Filter: ALL, APP, CART, IMG, CANVAS, MOV, SHEET.
++4. **Installieren.** Wähle einen Eintrag. INFO zeigt Autor, Datum, Lizenz, Sprachen, Tags und Dateien; INSTALL lädt sie herunter.
++5. **Neu laden.** Steht in der Statuszeile `OK - TYPE RELOAD IN CMD`, gib im Terminal `RELOAD` ein, damit PY16OS neue Apps lädt.
++
++Der STORE braucht eine Internetverbindung zu `raw.githubusercontent.com`. Er legt die Dateien hier ab (relativ zum Arbeitsverzeichnis):
++
++| Inhalt | Ordner |
++| --- | --- |
++| Apps und ihre Icons (`.py`, Icons aus `apps/`) | `apps/` |
++| Cartridges (`.pdf`, `.p16`) | `downloads/` |
++| Wallpaper, Icons, Animationen (`.p16canvas`, `.p16img`, `.p16mov`, `.p16sheet`) | `downloads/` |
++
++## Von Hand
++
++- **Cartridges:** Lade die PDF auf der Spieleseite herunter und lade sie in PY16, siehe [Cartridges & PDF](https://github.com/ProfPlanloz/py16/wiki/DE-Cartridges) im PY16-Wiki.
++- **PY16OS-Apps und -Spiele:** Lade die `.py`-Datei und das `.p16img`-Icon aus dem App-Ordner herunter, lege beide in `apps/` und gib `RELOAD` ein. Details: [Eine eigene PY16OS-App schreiben – Installieren](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-App#installieren).
++- **Wallpaper:** [CANVAS256](Canvas256-DE) öffnet die neueste `.p16canvas`-Datei im Arbeitsverzeichnis, nicht in `downloads/`. Verschiebe ein Wallpaper dorthin, um es zu bearbeiten.
++- **Icons:** [B-IMG](B-IMG-DE) listet die `.p16img`-Dateien in `apps/`. Kopiere ein Icon dorthin, um es zu bearbeiten.
++
++## Im Browser
++
++Jede Cartridge-Seite hat einen Link **Im Web Player ausprobieren**, der das Spiel direkt aus diesem Repository lädt. Nicht jede Cartridge läuft im Browser, PY16OS-Apps gar nicht.
++
++**Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/Installing-Content.md b/Installing-Content.md
+new file mode 100644
+index 0000000..0b5f929
+--- /dev/null
++++ b/Installing-Content.md
+@@ -0,0 +1,44 @@
++# Installing content
++
++**🇬🇧 English** | [🇩🇪 Deutsch](Installing-Content-DE)
++
++[Home](Home) · [Getting Started](Getting-Started) · [Application Library](Application-Library)
++
++---
++
++There are two ways to get games, apps and assets from the App Store onto your PY16: the **STORE** app inside PY16OS, or downloading the files yourself.
++
++## With the STORE app in PY16OS
++
++| Catalog | Entry details |
++| :---: | :---: |
++| ![STORE: list](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/store_list.png) | ![STORE: info card](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/apps/store_info.png) |
++
++The STORE reads the App Store catalog [`index.json`](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) and installs an entry with one click.
++
++1. **Get the STORE.** Copy [`apps/appstore.py`](https://github.com/ProfPlanloz/py16/blob/main/apps/appstore.py) from the PY16 repository into the `apps/` folder of the working directory you start PY16 from. For the file-type icons, also copy the [`apps/appstore/`](https://github.com/ProfPlanloz/py16/tree/main/apps/appstore) folder. The STORE itself is not listed in the catalog.
++2. **Load it.** Start PY16OS or type `RELOAD` in the PY16OS terminal (CMD). The STORE icon appears on the desktop.
++3. **Browse.** The STORE loads the catalog and shows how many entries it found. `<<` and `>>` switch the filter: ALL, APP, CART, IMG, CANVAS, MOV, SHEET.
++4. **Install.** Select an entry. INFO shows author, date, license, languages, tags and files; INSTALL downloads them.
++5. **Reload.** When the status line says `OK - TYPE RELOAD IN CMD`, type `RELOAD` in the terminal so PY16OS loads new apps.
++
++The STORE needs an internet connection to `raw.githubusercontent.com`. It writes the files here (relative to the working directory):
++
++| Content | Folder |
++| --- | --- |
++| Apps and their icons (`.py`, icons from `apps/`) | `apps/` |
++| Cartridges (`.pdf`, `.p16`) | `downloads/` |
++| Wallpapers, icons, animations (`.p16canvas`, `.p16img`, `.p16mov`, `.p16sheet`) | `downloads/` |
++
++## By hand
++
++- **Cartridges:** Download the PDF from the game page and load it in PY16, see [Cartridges & PDF](https://github.com/ProfPlanloz/py16/wiki/EN-Cartridges) in the PY16 wiki.
++- **PY16OS apps and games:** Download the `.py` file and the `.p16img` icon from the app folder, put both into `apps/` and type `RELOAD`. Details: [Write your own PY16OS app – Install](https://github.com/ProfPlanloz/py16/wiki/EN-PY16OS-App#install).
++- **Wallpapers:** [CANVAS256](Canvas256) opens the newest `.p16canvas` file in the working directory, not in `downloads/`. Move a wallpaper there to edit it.
++- **Icons:** [B-IMG](B-IMG) lists the `.p16img` files in `apps/`. Copy an icon there to edit it.
++
++## In the browser
++
++Each cartridge page has a **Try it in the Web Player** link that loads the game directly from this repository. Not every cartridge runs in the browser, and PY16OS apps do not.
++
++**Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/Killerland99-DE.md b/Killerland99-DE.md
+index a8f1fb6..f3509f6 100644
+--- a/Killerland99-DE.md
++++ b/Killerland99-DE.md
+@@ -8,37 +8,48 @@
+ 
+ **Twin-Stick-Shooter / Horror** · PDF-Cartridge
+ 
+-Ein Twin-Stick-Shooter mit Horror-Thematik für die PY16 Fantasy Console.
++Ein 1996 eröffneter, verlassener Freizeitpark ist zur illegalen Live-Show geworden. Kämpfe dich durch 5 Themenzonen mit 20 Arenen, wähle verzweigte Routen, besiege 5 Bosse und erreiche den Kontrollraum, um zu entkommen. Acht Waffen mit begrenzter Munition, Kombos bis 5×, Zuschauerabstimmungen zwischen den Wellen und Koop für zwei Spieler mit Gamepads.
+ 
+-![Killerland99-Wallpaper – Artwork, kein Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/killerland99.png)
++| Titelbild | Spielszene |
++| :---: | :---: |
++| ![Killerland99 – Titelbild](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_title.png) | ![Killerland99 – Spielszene](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_play.png) |
+ 
+-*Passendes Wallpaper (kein Gameplay-Screenshot). * · [Wallpaper-Galerie](Wallpaper-Gallery-DE)
++*Screenshots aus der PY16-Engine.*
+ 
+ ## Spiel herunterladen
+ 
+ **[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/killerland99.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/killerland99.pdf)
+ 
+-Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
++Öffne die PDF-Cartridge in der nativen PY16 Fantasy Console oder installiere sie mit der STORE-App in PY16OS ([Inhalte installieren](Installing-Content-DE)). Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
+ 
+-[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player (Kompatibilität nicht geprüft)](https://profplanloz.github.io/py16-web-player/)
++[▶ Im Web Player ausprobieren](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fkillerland99.pdf) – die Browser-Kompatibilität dieses Spiels ist noch nicht geprüft.
+ 
+ ## Steuerung
+ 
+-Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Cartridge bereitgestellten Hinweise, sofern vorhanden.
++| Eingabe | Aktion |
++| --- | --- |
++| Pfeiltasten / Steuerkreuz | In 8 Richtungen bewegen |
++| W A S D | In 8 Richtungen schießen (Tastatur) |
++| Gamepad-Aktionstasten | Schießen (Belegung beim ersten Start einrichten) |
++| Maus + Linksklick | Zielen und schießen (1 Spieler) |
++| Leertaste / Back | Dash: kurz unverwundbar, mit Abklingzeit |
++| Enter / Start | Start, bestätigen, nächste Story-Karte |
++| Leertaste / Back im Titelbild | Musik an/aus |
++| Leertaste / Back in der Story | Story überspringen |
++| Shift / LB | Gamepad-Feuertasten einrichten |
++| Start + Back gleichzeitig | Zurück zum PY16-BIOS |
+ 
+ ## Spieldetails
+ 
+ | Feld | Angabe |
+ | --- | --- |
+-| Version | 1.0 |
++| Version | 1.7 |
+ | Erstellt (Katalog) | 2025-12-07 |
+ | Spielsprachen | EN |
+ | Mitwirkende (Katalog) | PROFPLANLOZ / CHATGPT / CLAUDE |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
++Passendes Artwork: [Killerland99-Wallpaper](Wallpaper-Gallery-DE)
+ 
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+diff --git a/Killerland99.md b/Killerland99.md
+index f8d59ec..0f2d6f4 100644
+--- a/Killerland99.md
++++ b/Killerland99.md
+@@ -8,37 +8,48 @@
+ 
+ **Twin-stick shooter / horror** · PDF cartridge
+ 
+-A horror-themed twin-stick shooter for the PY16 Fantasy Console.
++An abandoned amusement park from 1996 has become an illegal live show. Fight through 5 themed zones with 20 arenas, choose branching routes, beat 5 bosses and reach the Control Room to escape. Eight weapons with limited ammo, combos up to 5×, audience votes between waves, and co-op for two players with gamepads.
+ 
+-![Killerland99 wallpaper — artwork, not gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/killerland99.png)
++| Title screen | Gameplay |
++| :---: | :---: |
++| ![Killerland99 – Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_title.png) | ![Killerland99 – Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/killerland99_play.png) |
+ 
+-*Related wallpaper (not a gameplay screenshot).* · [Wallpaper Gallery](Wallpaper-Gallery)
++*Screenshots taken in the PY16 engine.*
+ 
+ ## Get the game
+ 
+ **[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/killerland99.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/killerland99.pdf)
+ 
+-Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
++Open the PDF cartridge in the native PY16 Fantasy Console, or install it with the STORE app in PY16OS ([Installing content](Installing-Content)). The PDF is a cartridge container; an ordinary PDF viewer does not run the game.
+ 
+-[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player](https://profplanloz.github.io/py16-web-player/)
++[▶ Try it in the Web Player](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fkillerland99.pdf) – browser compatibility has not been checked for this game yet.
+ 
+ ## Controls
+ 
+-Game-specific controls have not yet been verified. See the instructions supplied with the cartridge, if available.
++| Input | Action |
++| --- | --- |
++| Arrow keys / D-pad | Move in 8 directions |
++| W A S D | Fire in 8 directions (keyboard) |
++| Gamepad face buttons | Fire (layout is set up on first start) |
++| Mouse + left click | Aim and fire (1 player) |
++| Space / Back | Dash: brief invulnerability, with cooldown |
++| Enter / Start | Start, confirm, next story card |
++| Space / Back on the title screen | Music on/off |
++| Space / Back during the story | Skip the story |
++| Shift / LB | Set up gamepad fire buttons |
++| Start + Back together | Return to the PY16 BIOS |
+ 
+ ## Game details
+ 
+ | Field | Value |
+ | --- | --- |
+-| Version | 1.0 |
++| Version | 1.7 |
+ | Created (catalog) | 2025-12-07 |
+ | Game languages | EN |
+ | Credits (catalog) | PROFPLANLOZ / CHATGPT / CLAUDE |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
++Related artwork: [Killerland99 wallpaper](Wallpaper-Gallery)
+ 
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+diff --git a/Mahjong-DE.md b/Mahjong-DE.md
+index 03c953f..4202aa5 100644
+--- a/Mahjong-DE.md
++++ b/Mahjong-DE.md
+@@ -8,19 +8,25 @@
+ 
+ **Steinrätsel** · PY16OS-Spiel
+ 
+-Ein Legespiel mit mehreren Steinebenen und zufällig gemischtem Spielfeld.
++Ein Legespiel mit 60 Steinen auf drei Ebenen und zufällig gemischtem Spielfeld.
+ 
+-## Spiel herunterladen
++![MAHJONG in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/mahjong_app.png)
+ 
+-**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/mahjong_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/mahjong_app/mahjong_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/mahjong_app/mahjong_app.p16img)
++*Screenshot aus PY16OS.*
++
++## Spiel herunterladen
+ 
+-Dieses Spiel ist ein PY16OS-Plugin. Verwende die Python-Datei und das zugehörige Icon mit PY16OS; siehe die Desktop-Anleitung.
++Installiere es mit der STORE-App in PY16OS oder kopiere Python-Datei und Icon in den Ordner `apps/` und gib im PY16OS-Terminal `RELOAD` ein: [Inhalte installieren](Installing-Content-DE).
+ 
+-[PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
++**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/mahjong_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/mahjong_app/mahjong_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/mahjong_app/mahjong_app.p16img)
+ 
+ ## Steuerung
+ 
+-Klicke freie, zugängliche Steine an, um passende Paare zu bilden. Ein erneuter Klick hebt die Auswahl auf.
++| Eingabe | Aktion |
++| --- | --- |
++| Freien Stein anklicken | Auswählen; passenden freien Stein anklicken, um das Paar zu entfernen |
++| Ausgewählten Stein erneut anklicken | Auswahl aufheben |
++| NEW / SHUFFLE | Neues Spiel / verbleibende Steine neu mischen |
+ 
+ ## Spieldetails
+ 
+@@ -32,10 +38,6 @@ Klicke freie, zugängliche Steine an, um passende Paare zu bilden. Ein erneuter
+ | Mitwirkende (Katalog) | PROFPLANLOZ / GEMINI |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Quellcode als Grundlage der Steuerungshinweise](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/mahjong_app/mahjong_app.py)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/Mahjong.md b/Mahjong.md
+index ead6b4b..f64e99f 100644
+--- a/Mahjong.md
++++ b/Mahjong.md
+@@ -8,19 +8,25 @@
+ 
+ **Tile puzzle** · PY16OS game
+ 
+-A layered tile-matching puzzle with a shuffled board.
++A layered tile-matching puzzle with 60 tiles on three levels and a shuffled board.
+ 
+-## Get the game
++![MAHJONG in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/mahjong_app.png)
+ 
+-**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/mahjong_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/mahjong_app/mahjong_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/mahjong_app/mahjong_app.p16img)
++*Screenshot taken in PY16OS.*
++
++## Get the game
+ 
+-This game is a PY16OS plugin. Use the Python file and matching icon with PY16OS; see the desktop guide.
++Install it with the STORE app in PY16OS, or copy the Python file and the icon into the `apps/` folder and type `RELOAD` in the PY16OS terminal: [Installing content](Installing-Content).
+ 
+-[PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps)
++**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/mahjong_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/mahjong_app/mahjong_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/mahjong_app/mahjong_app.p16img)
+ 
+ ## Controls
+ 
+-Click exposed, free tiles to select matching pairs. Clicking the selected tile again deselects it.
++| Input | Action |
++| --- | --- |
++| Click a free tile | Select it; click a matching free tile to remove the pair |
++| Click the selected tile again | Deselect |
++| NEW / SHUFFLE | New game / reshuffle the remaining tiles |
+ 
+ ## Game details
+ 
+@@ -32,10 +38,6 @@ Click exposed, free tiles to select matching pairs. Clicking the selected tile a
+ | Credits (catalog) | PROFPLANLOZ / GEMINI |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Source used for controls](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/mahjong_app/mahjong_app.py)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/MicroCity-16-DE.md b/MicroCity-16-DE.md
+index 4f9ed85..f663fc6 100644
+--- a/MicroCity-16-DE.md
++++ b/MicroCity-16-DE.md
+@@ -8,34 +8,51 @@
+ 
+ **Stadtsimulation** · PDF-Cartridge
+ 
+-Eine Städtebau-Simulation für das PY16-Ökosystem.
++Baue eine Stadt auf Karten bis 64×52 Felder: Wohn-, Gewerbe- und Industriezonen ausweisen, getrennte Strom- und Wassernetze betreiben, Bus- und Bahnlinien einrichten und mit Nachbarstädten handeln. Gespielt wird im Karrieremodus, im Sandkasten mit Geländebearbeitung oder in Szenarien. Das Spiel ist auf Deutsch und Englisch (Umschalten im Hauptmenü) und speichert nach `~/.microcity16/`.
++
++| Titelbild | Spielszene |
++| :---: | :---: |
++| ![MicroCity 16 – Titelbild](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/microcity_16_title.png) | ![MicroCity 16 – Spielszene](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/microcity_16_play.png) |
++
++*Screenshots aus der PY16-Engine.*
+ 
+ ## Spiel herunterladen
+ 
+ **[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/microcity_16.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/microcity_16.pdf)
+ 
+-Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
++Öffne die PDF-Cartridge in der nativen PY16 Fantasy Console oder installiere sie mit der STORE-App in PY16OS ([Inhalte installieren](Installing-Content-DE)). Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
+ 
+-[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player (Kompatibilität nicht geprüft)](https://profplanloz.github.io/py16-web-player/)
++[▶ Im Web Player ausprobieren](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fmicrocity_16.pdf) – die Browser-Kompatibilität dieses Spiels ist noch nicht geprüft.
+ 
+ ## Steuerung
+ 
+-Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Cartridge bereitgestellten Hinweise, sofern vorhanden.
++| Eingabe | Aktion |
++| --- | --- |
++| **Mausmodus** |  |
++| Linksklick / halten | Bauen, Straßen, Zonen, Gleise, Leitungen ziehen |
++| Rechtsklick | Abreißen |
++| Pfeiltasten / W A S D | Karte scrollen |
++| 1–8, Z, X, B | Werkzeug wählen, Werkzeugseite wechseln, Kategorien öffnen |
++| Leertaste / Q / E | Pause; langsamer / schneller (1×, 2×, 4×) |
++| I / T / O / M / G / U | Inspektor, Steuern, Kartenansicht, Minikarte, Weltmenü, Rückgängig |
++| **Pad-/Tastaturmodus** |  |
++| Steuerkreuz / Pfeiltasten | Baucursor bewegen |
++| A (Z) | Bauen / OK |
++| B (X) | Bauwerkzeuge / zurück |
++| X (A) / Y (S) | Inspektor / ein Feld abreißen |
++| Start (Enter) / Back | Stadtmenü / Pause |
++| Shift + Enter | Zwischen Maus- und Padmodus wechseln |
+ 
+ ## Spieldetails
+ 
+ | Feld | Angabe |
+ | --- | --- |
+-| Version | 1.0 |
++| Version | 2.5.1 |
+ | Erstellt (Katalog) | 2025-12-06 |
+ | Spielsprachen | EN, DE |
+ | Mitwirkende (Katalog) | PROFPLANLOZ / CHATGPT |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/MicroCity-16.md b/MicroCity-16.md
+index 226169f..a0573a0 100644
+--- a/MicroCity-16.md
++++ b/MicroCity-16.md
+@@ -8,34 +8,51 @@
+ 
+ **City simulation** · PDF cartridge
+ 
+-A city-building simulation for the PY16 ecosystem.
++Build a city on maps of up to 64×52 tiles: zone residential, commercial and industrial areas, run separate power and water networks, set up bus and rail lines and trade with neighbouring cities. Play in career mode, in sandbox mode with terraforming, or in scenarios. The game speaks German and English (switch in the main menu) and saves to `~/.microcity16/`.
++
++| Title screen | Gameplay |
++| :---: | :---: |
++| ![MicroCity 16 – Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/microcity_16_title.png) | ![MicroCity 16 – Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/microcity_16_play.png) |
++
++*Screenshots taken in the PY16 engine.*
+ 
+ ## Get the game
+ 
+ **[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/microcity_16.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/microcity_16.pdf)
+ 
+-Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
++Open the PDF cartridge in the native PY16 Fantasy Console, or install it with the STORE app in PY16OS ([Installing content](Installing-Content)). The PDF is a cartridge container; an ordinary PDF viewer does not run the game.
+ 
+-[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player (compatibility not tested)](https://profplanloz.github.io/py16-web-player/)
++[▶ Try it in the Web Player](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fmicrocity_16.pdf) – browser compatibility has not been checked for this game yet.
+ 
+ ## Controls
+ 
+-Game-specific controls have not yet been verified. See the instructions supplied with the cartridge, if available.
++| Input | Action |
++| --- | --- |
++| **Mouse mode** |  |
++| Left click / hold | Build, drag roads, zones, tracks, cables and pipes |
++| Right click | Demolish |
++| Arrow keys / W A S D | Scroll the map |
++| 1–8, Z, X, B | Pick a tool, switch tool page, open categories |
++| Space / Q / E | Pause; slower / faster (1×, 2×, 4×) |
++| I / T / O / M / G / U | Inspector, taxes, map overlay, minimap, world menu, undo |
++| **Pad / keyboard mode** |  |
++| D-pad / arrow keys | Move the build cursor |
++| A (Z) | Build / OK |
++| B (X) | Build tools / back |
++| X (A) / Y (S) | Inspector / demolish one tile |
++| Start (Enter) / Back | City menu / pause |
++| Shift + Enter | Switch between mouse and pad mode |
+ 
+ ## Game details
+ 
+ | Field | Value |
+ | --- | --- |
+-| Version | 1.0 |
++| Version | 2.5.1 |
+ | Created (catalog) | 2025-12-06 |
+ | Game languages | EN, DE |
+ | Credits (catalog) | PROFPLANLOZ / CHATGPT |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/Minesweeper-DE.md b/Minesweeper-DE.md
+index 027273c..d43a76c 100644
+--- a/Minesweeper-DE.md
++++ b/Minesweeper-DE.md
+@@ -8,19 +8,28 @@
+ 
+ **Logikrätsel** · PY16OS-Spiel
+ 
+-Ein Minesweeper-Spiel mit drei Schwierigkeitsstufen: 8×8, 12×12 und 16×12.
++Ein Minesweeper-Spiel mit drei Feldgrößen: 8×8, 12×12 und 16×12. Das Spiel kommt ohne Texte aus, nur mit Zahlen und den Schaltflächen L, M und S.
+ 
+-## Spiel herunterladen
++![MINEN (Minesweeper) in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/minesweeper_app.png)
+ 
+-**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/minesweeper_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/minesweeper_app/minesweeper_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/minesweeper_app/minesweeper_app.p16img)
++*Screenshot aus PY16OS.*
+ 
+-Dieses Spiel ist ein PY16OS-Plugin. Verwende die Python-Datei und das zugehörige Icon mit PY16OS; siehe die Desktop-Anleitung.
++## Spiel herunterladen
+ 
+-[PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
++Installiere es mit der STORE-App in PY16OS oder kopiere Python-Datei und Icon in den Ordner `apps/` und gib im PY16OS-Terminal `RELOAD` ein: [Inhalte installieren](Installing-Content-DE).
++
++**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/minesweeper_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/minesweeper_app/minesweeper_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/minesweeper_app/minesweeper_app.p16img)
+ 
+ ## Steuerung
+ 
+-Decke Felder mit der primären Eingabe auf. Rechtsklick oder X setzt bzw. entfernt eine Flagge.
++| Eingabe | Aktion |
++| --- | --- |
++| Feld anklicken (oder Z) | Aufdecken |
++| Rechtsklick / X | Flagge setzen oder entfernen (siehe bekanntes Problem) |
++| L / M / S | Feldgröße 8×8, 12×12 oder 16×12 |
++| Smiley | Neues Spiel |
++
++**Bekanntes Problem (PY16OS 1.1):** PY16OS gibt Rechtsklick und X-Taste noch nicht an Apps weiter, deshalb lassen sich derzeit keine Flaggen setzen.
+ 
+ ## Spieldetails
+ 
+@@ -28,14 +37,10 @@ Decke Felder mit der primären Eingabe auf. Rechtsklick oder X setzt bzw. entfer
+ | --- | --- |
+ | Version | 1.0 |
+ | Erstellt (Katalog) | 2026-05-30 |
+-| Spielsprachen | Nicht angegeben |
++| Spielsprachen | — (sprachneutral) |
+ | Mitwirkende (Katalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Quellcode als Grundlage der Steuerungshinweise](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/minesweeper_app/minesweeper_app.py)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/Minesweeper.md b/Minesweeper.md
+index 0c82ace..debd4dc 100644
+--- a/Minesweeper.md
++++ b/Minesweeper.md
+@@ -8,19 +8,28 @@
+ 
+ **Logic puzzle** · PY16OS game
+ 
+-A Minesweeper game with three difficulty levels: 8×8, 12×12 and 16×12.
++A Minesweeper game with three board sizes: 8×8, 12×12 and 16×12. The game has no texts, only numbers and the buttons L, M and S.
+ 
+-## Get the game
++![MINEN (Minesweeper) in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/minesweeper_app.png)
+ 
+-**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/minesweeper_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/minesweeper_app/minesweeper_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/minesweeper_app/minesweeper_app.p16img)
++*Screenshot taken in PY16OS.*
+ 
+-This game is a PY16OS plugin. Use the Python file and matching icon with PY16OS; see the desktop guide.
++## Get the game
+ 
+-[PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps)
++Install it with the STORE app in PY16OS, or copy the Python file and the icon into the `apps/` folder and type `RELOAD` in the PY16OS terminal: [Installing content](Installing-Content).
++
++**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/minesweeper_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/minesweeper_app/minesweeper_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/minesweeper_app/minesweeper_app.p16img)
+ 
+ ## Controls
+ 
+-Use primary input to reveal a cell and right-click or X to toggle a flag.
++| Input | Action |
++| --- | --- |
++| Click a cell (or Z) | Reveal it |
++| Right click / X | Set or remove a flag (see known issue) |
++| L / M / S | Board size 8×8, 12×12 or 16×12 |
++| Face button | New game |
++
++**Known issue (PY16OS 1.1):** PY16OS does not pass right-clicks and the X key to apps yet, so flags cannot be set at the moment.
+ 
+ ## Game details
+ 
+@@ -28,14 +37,10 @@ Use primary input to reveal a cell and right-click or X to toggle a flag.
+ | --- | --- |
+ | Version | 1.0 |
+ | Created (catalog) | 2026-05-30 |
+-| Game languages | Not specified |
++| Game languages | — (language-neutral) |
+ | Credits (catalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Source used for controls](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/minesweeper_app/minesweeper_app.py)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/Oichi-Kabu-DE.md b/Oichi-Kabu-DE.md
+index cfe941e..0cd9af1 100644
+--- a/Oichi-Kabu-DE.md
++++ b/Oichi-Kabu-DE.md
+@@ -8,19 +8,26 @@
+ 
+ **Kartenspiel** · PY16OS-Spiel
+ 
+-Ein Desktop-Kartenspiel nach Oichi Kabu mit Dealer und Spielrunden.
++Ein Desktop-Kartenspiel nach dem japanischen Oichi-Kabu: Nur die letzte Ziffer der Summe zählt, 9 ist am besten. Setze deinen Einsatz und spiele gegen den Dealer.
+ 
+-## Spiel herunterladen
++![OICHIKABU in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/oichikabu_app.png)
+ 
+-**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/oichikabu_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/oichikabu_app/oichikabu_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/oichikabu_app/oichikabu_app.p16img)
++*Screenshot aus PY16OS.*
++
++## Spiel herunterladen
+ 
+-Dieses Spiel ist ein PY16OS-Plugin. Verwende die Python-Datei und das zugehörige Icon mit PY16OS; siehe die Desktop-Anleitung.
++Installiere es mit der STORE-App in PY16OS oder kopiere Python-Datei und Icon in den Ordner `apps/` und gib im PY16OS-Terminal `RELOAD` ein: [Inhalte installieren](Installing-Content-DE).
+ 
+-[PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
++**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/oichikabu_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/oichikabu_app/oichikabu_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/oichikabu_app/oichikabu_app.p16img)
+ 
+ ## Steuerung
+ 
+-Benutze die Schaltflächen DEAL, HIT und STAND, um eine Runde zu spielen.
++| Eingabe | Aktion |
++| --- | --- |
++| -10 / +10 | Einsatz ändern |
++| DEAL | Karten austeilen |
++| HIT / STAND | Weitere Karte / Hand behalten |
++| REPLAY | Nächste Runde |
+ 
+ ## Spieldetails
+ 
+@@ -28,14 +35,10 @@ Benutze die Schaltflächen DEAL, HIT und STAND, um eine Runde zu spielen.
+ | --- | --- |
+ | Version | 1.0 |
+ | Erstellt (Katalog) | 2026-06-01 |
+-| Spielsprachen | Nicht angegeben |
++| Spielsprachen | EN |
+ | Mitwirkende (Katalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Quellcode als Grundlage der Steuerungshinweise](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/oichikabu_app/oichikabu_app.py)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/Oichi-Kabu.md b/Oichi-Kabu.md
+index d379394..46141ee 100644
+--- a/Oichi-Kabu.md
++++ b/Oichi-Kabu.md
+@@ -8,19 +8,26 @@
+ 
+ **Card game** · PY16OS game
+ 
+-A desktop card game based on Oichi Kabu, with a dealer and player rounds.
++A desktop card game based on the Japanese game Oichi-Kabu: only the last digit of your total counts, and 9 is best. Bet, then play against the dealer.
+ 
+-## Get the game
++![OICHIKABU in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/oichikabu_app.png)
+ 
+-**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/oichikabu_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/oichikabu_app/oichikabu_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/oichikabu_app/oichikabu_app.p16img)
++*Screenshot taken in PY16OS.*
++
++## Get the game
+ 
+-This game is a PY16OS plugin. Use the Python file and matching icon with PY16OS; see the desktop guide.
++Install it with the STORE app in PY16OS, or copy the Python file and the icon into the `apps/` folder and type `RELOAD` in the PY16OS terminal: [Installing content](Installing-Content).
+ 
+-[PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps)
++**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/oichikabu_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/oichikabu_app/oichikabu_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/oichikabu_app/oichikabu_app.p16img)
+ 
+ ## Controls
+ 
+-Use the on-screen DEAL, HIT and STAND buttons to play a round.
++| Input | Action |
++| --- | --- |
++| -10 / +10 | Change the bet |
++| DEAL | Deal the cards |
++| HIT / STAND | Take another card / keep your hand |
++| REPLAY | Next round |
+ 
+ ## Game details
+ 
+@@ -28,14 +35,10 @@ Use the on-screen DEAL, HIT and STAND buttons to play a round.
+ | --- | --- |
+ | Version | 1.0 |
+ | Created (catalog) | 2026-06-01 |
+-| Game languages | Not specified |
++| Game languages | EN |
+ | Credits (catalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Source used for controls](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/oichikabu_app/oichikabu_app.py)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/PY16-Backgammon-DE.md b/PY16-Backgammon-DE.md
+index c258162..d81cc43 100644
+--- a/PY16-Backgammon-DE.md
++++ b/PY16-Backgammon-DE.md
+@@ -8,34 +8,44 @@
+ 
+ **Brettspiel** · PDF-Cartridge
+ 
+-Das klassische Brettspiel für das PY16-Ökosystem.
++Backgammon Deluxe gegen einen Computergegner mit vier Schwierigkeitsstufen und sechs Persönlichkeiten oder gegen eine zweite Person am selben Bildschirm (zwei Gamepads möglich). Schnelles Spiel oder Match bis 15 Punkte mit Dopplerwürfel und Crawford-Regel, Rückgängig innerhalb eines Zugs, sechs Brett-Designs und eigene Menümusik.
++
++| Titelbild | Spielszene |
++| :---: | :---: |
++| ![PY16 Backgammon – Titelbild](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16_backgammon_title.png) | ![PY16 Backgammon – Spielszene](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16_backgammon_play.png) |
++
++*Screenshots aus der PY16-Engine.*
+ 
+ ## Spiel herunterladen
+ 
+ **[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16_backgammon.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16_backgammon.pdf)
+ 
+-Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
++Öffne die PDF-Cartridge in der nativen PY16 Fantasy Console oder installiere sie mit der STORE-App in PY16OS ([Inhalte installieren](Installing-Content-DE)). Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
+ 
+-[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player (Kompatibilität nicht geprüft)](https://profplanloz.github.io/py16-web-player/)
++[▶ Im Web Player ausprobieren](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fpy16_backgammon.pdf) – die Browser-Kompatibilität dieses Spiels ist noch nicht geprüft.
+ 
+ ## Steuerung
+ 
+-Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Cartridge bereitgestellten Hinweise, sofern vorhanden.
++| Eingabe | Aktion |
++| --- | --- |
++| Linksklick / Z / Leertaste | Würfeln, Stein wählen und ziehen, Zug bestätigen |
++| Rechtsklick / X | Weg abbrechen, Auswahl aufheben, letzten Zug zurücknehmen |
++| Pfeiltasten / Steuerkreuz | Brett-Cursor bewegen |
++| A | Doppeln anbieten (vor dem Würfeln) |
++| E | Pause, zurück zum Hauptmenü |
++| S | Match einrichten |
++| Shift / LB | Steuerungsoptionen |
+ 
+ ## Spieldetails
+ 
+ | Feld | Angabe |
+ | --- | --- |
+-| Version | 1.0 |
++| Version | 3.6 |
+ | Erstellt (Katalog) | 2025-10-26 |
+ | Spielsprachen | EN |
+ | Mitwirkende (Katalog) | PROFPLANLOZ / GEMINI / CHATGPT |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/PY16-Backgammon.md b/PY16-Backgammon.md
+index 8fab801..0f7fed6 100644
+--- a/PY16-Backgammon.md
++++ b/PY16-Backgammon.md
+@@ -8,34 +8,44 @@
+ 
+ **Board game** · PDF cartridge
+ 
+-The classic board game brought to the PY16 ecosystem.
++Backgammon Deluxe against a CPU opponent with four difficulty levels and six personalities, or against a friend on one screen (two gamepads supported). Quick game or match play up to 15 points with doubling cube and Crawford rule, undo within a turn, six board themes and original menu music.
++
++| Title screen | Gameplay |
++| :---: | :---: |
++| ![PY16 Backgammon – Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16_backgammon_title.png) | ![PY16 Backgammon – Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16_backgammon_play.png) |
++
++*Screenshots taken in the PY16 engine.*
+ 
+ ## Get the game
+ 
+ **[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16_backgammon.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16_backgammon.pdf)
+ 
+-Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
++Open the PDF cartridge in the native PY16 Fantasy Console, or install it with the STORE app in PY16OS ([Installing content](Installing-Content)). The PDF is a cartridge container; an ordinary PDF viewer does not run the game.
+ 
+-[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player (compatibility not tested)](https://profplanloz.github.io/py16-web-player/)
++[▶ Try it in the Web Player](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fpy16_backgammon.pdf) – browser compatibility has not been checked for this game yet.
+ 
+ ## Controls
+ 
+-Game-specific controls have not yet been verified. See the instructions supplied with the cartridge, if available.
++| Input | Action |
++| --- | --- |
++| Left click / Z / Space | Roll, select and move, confirm the turn |
++| Right click / X | Cancel path, deselect, undo the last move |
++| Arrow keys / D-pad | Move the board cursor |
++| A | Offer a double (before rolling) |
++| E | Pause to the main menu |
++| S | Match setup |
++| Shift / LB | Control options |
+ 
+ ## Game details
+ 
+ | Field | Value |
+ | --- | --- |
+-| Version | 1.0 |
++| Version | 3.6 |
+ | Created (catalog) | 2025-10-26 |
+ | Game languages | EN |
+ | Credits (catalog) | PROFPLANLOZ / GEMINI / CHATGPT |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/PY16-Casino-DE.md b/PY16-Casino-DE.md
+index 887fba7..8d6fb14 100644
+--- a/PY16-Casino-DE.md
++++ b/PY16-Casino-DE.md
+@@ -8,21 +8,39 @@
+ 
+ **Casino-Sammlung** · PDF-Cartridge
+ 
+-Eine Retro-Sammlung aus fünf Casinospielen mit Erfolgssystem und dynamischem Tag-/Nacht-Titelbildschirm.
++Fünf Casinospiele in einer Cartridge, mit einem Hafen-Titelbild, das von Tag zu Nacht wechselt, einem wachsenden Jackpot und 22 Erfolgen. Die Spielsprache lässt sich zwischen Englisch, Deutsch, Spanisch, Portugiesisch und Rumänisch umschalten.
+ 
+-[![Watch Gameplay](https://img.youtube.com/vi/cKZdpLoOKUg/hqdefault.jpg)](https://www.youtube.com/shorts/cKZdpLoOKUg)
++- **Slots:** fünf Walzen; drei oder mehr gleiche Symbole von links gewinnen, drei Bonus-Symbole bringen 10 Freispiele.
++- **Roulette:** Einsätze auf Zahlen, Farben, gerade/ungerade, Dutzende oder Kolonnen; bis zu 500 Credits pro Einsatz.
++- **Blackjack:** Der Dealer zieht bis 17, Blackjack zahlt 3:2.
++- **Video-Poker:** Jacks or Better; ein Royal Flush gewinnt den Mega-Jackpot.
++- **Premium (Oicho-Kabu):** Nur die letzte Ziffer der Summe zählt, 9 ist am besten; besondere Starthände gewinnen einen Anteil am Jackpot.
++
++| Titelbild | Spielszene |
++| :---: | :---: |
++| ![PY16 Casino – Titelbild](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16casino_title.png) | ![PY16 Casino – Spielszene](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16casino_play.png) |
++
++*Screenshots aus der PY16-Engine.*
++
++[![Gameplay-Video auf YouTube](https://img.youtube.com/vi/cKZdpLoOKUg/hqdefault.jpg)](https://www.youtube.com/shorts/cKZdpLoOKUg)
+ 
+ ## Spiel herunterladen
+ 
+ **[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16casino.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16casino.pdf)
+ 
+-Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
++Öffne die PDF-Cartridge in der nativen PY16 Fantasy Console oder installiere sie mit der STORE-App in PY16OS ([Inhalte installieren](Installing-Content-DE)). Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
+ 
+-[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player](https://profplanloz.github.io/py16-web-player/)
++[▶ Im Web Player ausprobieren](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fpy16casino.pdf) – die Browser-Kompatibilität dieses Spiels ist noch nicht geprüft.
+ 
+ ## Steuerung
+ 
+-Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Cartridge bereitgestellten Hinweise, sofern vorhanden.
++| Eingabe | Aktion |
++| --- | --- |
++| Pfeiltasten / Steuerkreuz | Navigieren |
++| Z / A-Taste | Bestätigen |
++| X / B-Taste | Spezialaktion |
++| Enter / Start | Menü |
++| Leertaste / Select | Zurück |
+ 
+ ## Spieldetails
+ 
+@@ -34,10 +52,6 @@ Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Ca
+ | Mitwirkende (Katalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/PY16-Casino.md b/PY16-Casino.md
+index 5259b91..94b3294 100644
+--- a/PY16-Casino.md
++++ b/PY16-Casino.md
+@@ -8,21 +8,39 @@
+ 
+ **Casino collection** · PDF cartridge
+ 
+-A retro-style collection of five casino games, with achievements and a dynamic day/night title screen.
++Five casino games in one cartridge, with a harbour title screen that changes from day to night, a progressive jackpot and 22 achievements. You can switch the in-game language between English, German, Spanish, Portuguese and Romanian.
+ 
+-[![Watch Gameplay](https://img.youtube.com/vi/cKZdpLoOKUg/hqdefault.jpg)](https://www.youtube.com/shorts/cKZdpLoOKUg)
++- **Slots:** five reels; three or more matching symbols from the left win, three bonus symbols give 10 free spins.
++- **Roulette:** bet on numbers, colours, even/odd, dozens or columns; up to 500 credits per bet.
++- **Blackjack:** the dealer draws to 17, blackjack pays 3:2.
++- **Video poker:** Jacks or Better; a royal flush wins the mega jackpot.
++- **Premium (Oicho-Kabu):** only the last digit of the total counts, 9 is best; special opening hands win a share of the jackpot.
++
++| Title screen | Gameplay |
++| :---: | :---: |
++| ![PY16 Casino – Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16casino_title.png) | ![PY16 Casino – Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/py16casino_play.png) |
++
++*Screenshots taken in the PY16 engine.*
++
++[![Watch gameplay on YouTube](https://img.youtube.com/vi/cKZdpLoOKUg/hqdefault.jpg)](https://www.youtube.com/shorts/cKZdpLoOKUg)
+ 
+ ## Get the game
+ 
+ **[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/py16casino.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16casino.pdf)
+ 
+-Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
++Open the PDF cartridge in the native PY16 Fantasy Console, or install it with the STORE app in PY16OS ([Installing content](Installing-Content)). The PDF is a cartridge container; an ordinary PDF viewer does not run the game.
+ 
+-[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player](https://profplanloz.github.io/py16-web-player/)
++[▶ Try it in the Web Player](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Fpy16casino.pdf) – browser compatibility has not been checked for this game yet.
+ 
+ ## Controls
+ 
+-Game-specific controls have not yet been verified. See the instructions supplied with the cartridge, if available.
++| Input | Action |
++| --- | --- |
++| Arrow keys / D-pad | Navigate |
++| Z / A button | Confirm |
++| X / B button | Special action |
++| Enter / Start | Menu |
++| Space / Select | Back |
+ 
+ ## Game details
+ 
+@@ -34,10 +52,6 @@ Game-specific controls have not yet been verified. See the instructions supplied
+ | Credits (catalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/PY16OS-and-Desktop-Apps-DE.md b/PY16OS-and-Desktop-Apps-DE.md
+index 3943d77..450aa13 100644
+--- a/PY16OS-and-Desktop-Apps-DE.md
++++ b/PY16OS-and-Desktop-Apps-DE.md
+@@ -4,33 +4,37 @@
+ 
+ ---
+ 
+-Der App Store enthält Programme, die speziell für **PY16OS** entwickelt wurden.
++Der App Store enthält Inhalte für **PY16OS**.
+ 
+-## Was ist PY16OS?
++## Was PY16OS ist
+ 
+-PY16OS ist eine fensterbasierte Desktop-Umgebung auf Basis der PY16-Fantasy-Konsole. Sie unterstützt einen Desktop, Fenster, Icons und installierbare Anwendungen. Der App Store zeigt Hilfsprogramme, Werkzeuge, Spiele und passende Assets.
++PY16OS ist eine fensterbasierte Desktop-Umgebung auf Basis der PY16 Fantasy Console, mit Taskleiste, sieben eingebauten Apps und einem Plugin-System für weitere Apps. Der App Store liefert dafür 10 Anwendungen und 6 Spiele.
+ 
+-[![Watch Gameplay](https://img.youtube.com/vi/VWWxktw2q8Y/hqdefault.jpg)](https://www.youtube.com/shorts/VWWxktw2q8Y)
++![MAHJONG auf dem PY16OS-Desktop](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/mahjong_app.png)
+ 
+-[PY16OS-Cartridge](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16os.pdf) · [Anwendungsbibliothek](Application-Library-DE)
++[![Gameplay ansehen](https://img.youtube.com/vi/VWWxktw2q8Y/hqdefault.jpg)](https://www.youtube.com/shorts/VWWxktw2q8Y)
+ 
+-## Beispielkategorien
++[PY16OS-Cartridge](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16os.pdf) · [PY16OS-Handbuch im PY16-Wiki](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-Handbuch)
++
++## Apps installieren
++
++Nutze die STORE-App in PY16OS oder kopiere die `.py`-Datei und das Icon einer App in den Ordner `apps/` und gib im PY16OS-Terminal `RELOAD` ein: [Inhalte installieren](Installing-Content-DE).
++
++## App-Kategorien
+ 
+ - Produktivität: **CALENDAR**, **SHEETS**
+ - Werkzeuge: **QRCODE**, **WEATHER**, **NEWS**
+ - KI / Chat: **OLLAMA**
+-- Grafik: **B-IMG**, **CANVAS256**
++- Grafik: **[B-IMG](B-IMG-DE)**, **[CANVAS256](Canvas256-DE)**
+ - Finanzen: **CRYPTO**, **EXCHANGE**
++- Spiele: [ARKANOID](Arkanoid-DE), [MAHJONG](Mahjong-DE), [MINEN](Minesweeper-DE), [OICHIKABU](Oichi-Kabu-DE), [SUDOKU](Sudoku-DE), [V-POKER](Video-Poker-DE)
+ 
+-## Anwendungsentwicklung
++Details, Voraussetzungen und Sprachen: [Anwendungsbibliothek](Application-Library-DE).
+ 
+-Im [PY16-Hauptrepository](https://github.com/ProfPlanloz/py16) gibt es eine KI-Kurzanleitung zum Erstellen von PY16OS-Plugins: `ai_cheatsheets/ai_cheatsheet(py16OS_apps).md`.
++**Bekanntes Problem (PY16OS 1.1):** PY16OS gibt Rechtsklick und X-Taste noch nicht an Apps weiter. Funktionen, die darauf aufbauen, etwa die Pause in ARKANOID oder Flaggen in MINEN, funktionieren derzeit nicht.
+ 
+-Die Anwendungen aus dem App Store eignen sich als Beispiele für die Entwicklung eigener kompatibler Programme.
++## App-Entwicklung
+ 
+-## Vorschläge für spätere Ergänzungen
++Jede App ist eine einzelne Python-Datei. Das PY16-Wiki erklärt die Schnittstelle und wie du eine eigene App schreibst und installierst: [Plugin-Schnittstelle](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-Plugins) · [Eine eigene PY16OS-App schreiben](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-App) · [PY16OS für Fortgeschrittene](https://github.com/ProfPlanloz/py16/wiki/DE-PY16OS-Fortgeschritten).
+ 
+-- Screenshots des Desktops und einzelner Anwendungen
+-- Demo-Videos oder Shorts
+-- Eine kurze Installationsanleitung
+-- Empfohlene Anwendungen für den Einstieg
++Das PY16-Repository enthält außerdem einen KI-Spickzettel für PY16OS-Apps: [`ai_cheatsheets/ai_cheatsheet(py16OS_apps).md`](https://github.com/ProfPlanloz/py16/blob/main/ai_cheatsheets/ai_cheatsheet%28py16OS_apps%29.md). Auch die Apps im App Store sind gute Beispiele.
+diff --git a/PY16OS-and-Desktop-Apps.md b/PY16OS-and-Desktop-Apps.md
+index 9e53abb..ca7735f 100644
+--- a/PY16OS-and-Desktop-Apps.md
++++ b/PY16OS-and-Desktop-Apps.md
+@@ -8,29 +8,33 @@ The App Store includes content designed for **PY16OS**.
+ 
+ ## What PY16OS is
+ 
+-PY16OS is a windowed desktop environment built on the PY16 fantasy console. It supports a desktop, windows, icons and installable app content. The App Store showcases utilities, tools, games and supporting assets.
++PY16OS is a windowed desktop environment built on the PY16 fantasy console, with a taskbar, seven built-in apps and a plugin system for more apps. The App Store provides 10 applications and 6 games for it.
++
++![MAHJONG on the PY16OS desktop](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/mahjong_app.png)
+ 
+ [![Watch Gameplay](https://img.youtube.com/vi/VWWxktw2q8Y/hqdefault.jpg)](https://www.youtube.com/shorts/VWWxktw2q8Y)
+ 
+-[PY16OS cartridge](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16os.pdf) · [Application Library](Application-Library)
++[PY16OS cartridge](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/py16os.pdf) · [PY16OS guide in the PY16 wiki](https://github.com/ProfPlanloz/py16/wiki/EN-PY16OS-Guide)
++
++## Installing apps
++
++Use the STORE app inside PY16OS, or copy an app's `.py` file and icon into the `apps/` folder and type `RELOAD` in the PY16OS terminal: [Installing content](Installing-Content).
+ 
+-## Example app categories
++## App categories
+ 
+ - Productivity: **CALENDAR**, **SHEETS**
+ - Utilities: **QRCODE**, **WEATHER**, **NEWS**
+ - AI / chat: **OLLAMA**
+-- Graphics: **B-IMG**, **CANVAS256**
++- Graphics: **[B-IMG](B-IMG)**, **[CANVAS256](Canvas256)**
+ - Finance: **CRYPTO**, **EXCHANGE**
++- Games: [ARKANOID](Arkanoid), [MAHJONG](Mahjong), [MINEN](Minesweeper), [OICHIKABU](Oichi-Kabu), [SUDOKU](Sudoku), [V-POKER](Video-Poker)
+ 
+-## App development
++Details, requirements and languages: [Application Library](Application-Library).
+ 
+-The [main PY16 repository](https://github.com/ProfPlanloz/py16) contains an AI cheat sheet for writing PY16OS plugin apps: `ai_cheatsheets/ai_cheatsheet(py16OS_apps).md`.
++**Known issue (PY16OS 1.1):** PY16OS does not pass right-clicks and the X key to apps yet. Functions that rely on them, such as pausing ARKANOID or setting flags in MINEN, do not work at the moment.
+ 
+-The applications in the App Store are useful examples for developing your own compatible software.
++## App development
+ 
+-## Suggested future additions
++Every app is a single Python file. The PY16 wiki explains the interface and how to write and install your own app: [Plugin interface](https://github.com/ProfPlanloz/py16/wiki/EN-PY16OS-Plugins) · [Write your own PY16OS app](https://github.com/ProfPlanloz/py16/wiki/EN-PY16OS-App) · [Advanced PY16OS](https://github.com/ProfPlanloz/py16/wiki/EN-Advanced-PY16OS).
+ 
+-- Desktop and app screenshots
+-- Demo videos or Shorts
+-- A short installation guide
+-- Recommended starter apps
++The PY16 repository also contains an AI cheat sheet for PY16OS apps: [`ai_cheatsheets/ai_cheatsheet(py16OS_apps).md`](https://github.com/ProfPlanloz/py16/blob/main/ai_cheatsheets/ai_cheatsheet%28py16OS_apps%29.md). The apps in the App Store are useful examples too.
+diff --git a/Sudoku-DE.md b/Sudoku-DE.md
+index e970fbe..8087dd4 100644
+--- a/Sudoku-DE.md
++++ b/Sudoku-DE.md
+@@ -8,19 +8,26 @@
+ 
+ **Zahlenrätsel** · PY16OS-Spiel
+ 
+-Ein klassisches 9×9-Sudoku in einem PY16OS-Fenster.
++Ein klassisches 9×9-Sudoku in einem PY16OS-Fenster mit drei Schwierigkeitsstufen (EINFACH, MITTEL, SCHWER).
+ 
+-## Spiel herunterladen
++![SUDOKU in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/sudoku_app.png)
+ 
+-**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sudoku_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.p16img)
++*Screenshot aus PY16OS.*
++
++## Spiel herunterladen
+ 
+-Dieses Spiel ist ein PY16OS-Plugin. Verwende die Python-Datei und das zugehörige Icon mit PY16OS; siehe die Desktop-Anleitung.
++Installiere es mit der STORE-App in PY16OS oder kopiere Python-Datei und Icon in den Ordner `apps/` und gib im PY16OS-Terminal `RELOAD` ein: [Inhalte installieren](Installing-Content-DE).
+ 
+-[PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
++**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sudoku_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.p16img)
+ 
+ ## Steuerung
+ 
+-Wähle ein Feld und benutze den Ziffernblock im Fenster zur Eingabe.
++| Eingabe | Aktion |
++| --- | --- |
++| Feld anklicken | Auswählen |
++| 1–9 im Ziffernblock | Ziffer eintragen |
++| X im Ziffernblock | Feld leeren |
++| EINFACH / MITTEL / SCHWER | Neues Rätsel in der gewählten Stufe |
+ 
+ ## Spieldetails
+ 
+@@ -28,14 +35,10 @@ Wähle ein Feld und benutze den Ziffernblock im Fenster zur Eingabe.
+ | --- | --- |
+ | Version | 1.0 |
+ | Erstellt (Katalog) | 2026-06-01 |
+-| Spielsprachen | EN |
++| Spielsprachen | DE |
+ | Mitwirkende (Katalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Quellcode als Grundlage der Steuerungshinweise](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.py)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/Sudoku.md b/Sudoku.md
+index f403e65..bc3f9a3 100644
+--- a/Sudoku.md
++++ b/Sudoku.md
+@@ -8,19 +8,26 @@
+ 
+ **Number puzzle** · PY16OS game
+ 
+-A classic 9×9 Sudoku game in a PY16OS window.
++A classic 9×9 Sudoku in a PY16OS window with three difficulty levels. The difficulty buttons are labelled in German (EINFACH, MITTEL, SCHWER).
+ 
+-## Get the game
++![SUDOKU in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/sudoku_app.png)
+ 
+-**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sudoku_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.p16img)
++*Screenshot taken in PY16OS.*
++
++## Get the game
+ 
+-This game is a PY16OS plugin. Use the Python file and matching icon with PY16OS; see the desktop guide.
++Install it with the STORE app in PY16OS, or copy the Python file and the icon into the `apps/` folder and type `RELOAD` in the PY16OS terminal: [Installing content](Installing-Content).
+ 
+-[PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps)
++**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/sudoku_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.p16img)
+ 
+ ## Controls
+ 
+-Select a cell and use the on-screen number pad to enter a digit.
++| Input | Action |
++| --- | --- |
++| Click a cell | Select it |
++| 1–9 on the number pad | Enter a digit |
++| X on the number pad | Clear the cell |
++| EINFACH / MITTEL / SCHWER | New puzzle: easy / medium / hard |
+ 
+ ## Game details
+ 
+@@ -28,14 +35,10 @@ Select a cell and use the on-screen number pad to enter a digit.
+ | --- | --- |
+ | Version | 1.0 |
+ | Created (catalog) | 2026-06-01 |
+-| Game languages | EN |
++| Game languages | DE |
+ | Credits (catalog) | PROFPLANLOZ / CLAUDE / GEMINI |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Source used for controls](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/sudoku_app/sudoku_app.py)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/Tux-Adventure-DE.md b/Tux-Adventure-DE.md
+index 27f8184..93d7832 100644
+--- a/Tux-Adventure-DE.md
++++ b/Tux-Adventure-DE.md
+@@ -8,19 +8,30 @@
+ 
+ **Jump ’n’ Run** · PDF-Cartridge
+ 
+-Ein Jump-’n’-Run-Abenteuer als spielbare PY16-Cartridge.
++Ein Jump-’n’-Run-Abenteuer: Rette Penny vor dem Lava-Gnom. Reise über eine 3D-Weltkarte und durch vier gefährliche Level. Die Menüs gibt es auf Deutsch und Englisch.
++
++| Titelbild | Spielszene |
++| :---: | :---: |
++| ![Tux Adventure – Titelbild](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/tux_adventure_title.png) | ![Tux Adventure – Spielszene](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/tux_adventure_play.png) |
++
++*Screenshots aus der PY16-Engine.*
+ 
+ ## Spiel herunterladen
+ 
+-**[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/tux_adventure_gemini_code_test2.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/tux_adventure_gemini_code_test2.pdf)
++**[⬇ PDF-Cartridge herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/tux_adventure.pdf)** · [Datei auf GitHub ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/tux_adventure.pdf)
+ 
+-Öffne die heruntergeladene PDF-Cartridge in der nativen PY16 Fantasy Console. Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
++Öffne die PDF-Cartridge in der nativen PY16 Fantasy Console oder installiere sie mit der STORE-App in PY16OS ([Inhalte installieren](Installing-Content-DE)). Die PDF dient als Cartridge-Container; ein gewöhnlicher PDF-Viewer führt das Spiel nicht aus.
+ 
+-[PY16-Konsole](https://github.com/ProfPlanloz/py16) · [Web Player (Kompatibilität nicht geprüft)](https://profplanloz.github.io/py16-web-player/)
++[▶ Im Web Player ausprobieren](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Ftux_adventure.pdf) – die Browser-Kompatibilität dieses Spiels ist noch nicht geprüft.
+ 
+ ## Steuerung
+ 
+-Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Cartridge bereitgestellten Hinweise, sofern vorhanden.
++| Eingabe | Aktion |
++| --- | --- |
++| Pfeiltasten | Bewegen / Weltkarte steuern |
++| Z | Springen / Level betreten |
++| X | Pause / zurück |
++| Enter | Bestätigen / im Menü navigieren |
+ 
+ ## Spieldetails
+ 
+@@ -28,14 +39,10 @@ Die spielspezifische Steuerung wurde noch nicht geprüft. Beachte die mit der Ca
+ | --- | --- |
+ | Version | 1.0 |
+ | Erstellt (Katalog) | 2026-05-12 |
+-| Spielsprachen | EN |
++| Spielsprachen | EN, DE |
+ | Mitwirkende (Katalog) | GEMINI / PROFPLANLOZ |
+ | Lizenz (Katalog) | CC0-1.0 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/Tux-Adventure.md b/Tux-Adventure.md
+index 25e97d6..045e72f 100644
+--- a/Tux-Adventure.md
++++ b/Tux-Adventure.md
+@@ -8,19 +8,30 @@
+ 
+ **Platformer** · PDF cartridge
+ 
+-A platform adventure distributed as a playable PY16 cartridge.
++A jump-and-run adventure: rescue Penny from the Lava Gnome. Travel across a 3D world map and through four dangerous levels. Menus are available in German and English.
++
++| Title screen | Gameplay |
++| :---: | :---: |
++| ![Tux Adventure – Title screen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/tux_adventure_title.png) | ![Tux Adventure – Gameplay](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/tux_adventure_play.png) |
++
++*Screenshots taken in the PY16 engine.*
+ 
+ ## Get the game
+ 
+-**[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/tux_adventure_gemini_code_test2.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/tux_adventure_gemini_code_test2.pdf)
++**[⬇ Download PDF cartridge](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/carts/tux_adventure.pdf)** · [View file on GitHub](https://github.com/ProfPlanloz/py16_appstore/blob/main/carts/tux_adventure.pdf)
+ 
+-Open the downloaded PDF cartridge in the native PY16 Fantasy Console. The PDF is a cartridge container, not a game that runs in an ordinary PDF viewer.
++Open the PDF cartridge in the native PY16 Fantasy Console, or install it with the STORE app in PY16OS ([Installing content](Installing-Content)). The PDF is a cartridge container; an ordinary PDF viewer does not run the game.
+ 
+-[PY16 Console](https://github.com/ProfPlanloz/py16) · [Web Player (compatibility not tested)](https://profplanloz.github.io/py16-web-player/)
++[▶ Try it in the Web Player](https://profplanloz.github.io/py16-web-player/?game=https%3A%2F%2Fraw.githubusercontent.com%2FProfPlanloz%2Fpy16_appstore%2Fmain%2Fcarts%2Ftux_adventure.pdf) – browser compatibility has not been checked for this game yet.
+ 
+ ## Controls
+ 
+-Game-specific controls have not yet been verified. See the instructions supplied with the cartridge, if available.
++| Input | Action |
++| --- | --- |
++| Arrow keys | Move / steer on the world map |
++| Z | Jump / enter a level |
++| X | Pause / back |
++| Enter | Confirm / navigate the menu |
+ 
+ ## Game details
+ 
+@@ -28,14 +39,10 @@ Game-specific controls have not yet been verified. See the instructions supplied
+ | --- | --- |
+ | Version | 1.0 |
+ | Created (catalog) | 2026-05-12 |
+-| Game languages | EN |
++| Game languages | EN, DE |
+ | Credits (catalog) | GEMINI / PROFPLANLOZ |
+ | License (catalog) | CC0-1.0 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/Video-Poker-DE.md b/Video-Poker-DE.md
+index 8a9168d..5557b9b 100644
+--- a/Video-Poker-DE.md
++++ b/Video-Poker-DE.md
+@@ -10,17 +10,25 @@
+ 
+ Ein Video-Poker-Desktop-Spiel mit Kartenauswahl, Nachziehen und Auswertung der Kartenhand.
+ 
+-## Spiel herunterladen
++![VPOKER / V-POKER in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/vpoker_app.png)
+ 
+-**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.p16img)
++*Screenshot aus PY16OS.*
++
++## Spiel herunterladen
+ 
+-Dieses Spiel ist ein PY16OS-Plugin. Verwende die Python-Datei und das zugehörige Icon mit PY16OS; siehe die Desktop-Anleitung.
++Installiere es mit der STORE-App in PY16OS oder kopiere Python-Datei und Icon in den Ordner `apps/` und gib im PY16OS-Terminal `RELOAD` ein: [Inhalte installieren](Installing-Content-DE).
+ 
+-[PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
++**[App-Ordner öffnen](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app)** · [Python-Quellcode](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.py) · [App-Icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.p16img)
+ 
+ ## Steuerung
+ 
+-Starte mit DEAL, klicke auf Karten zum Behalten und schließe die Hand mit DRAW ab.
++| Eingabe | Aktion |
++| --- | --- |
++| BET 1 / MAX | Einsatz um eins erhöhen / Höchsteinsatz |
++| DEAL | Fünf Karten austeilen |
++| Karte anklicken | Halten oder freigeben |
++| DRAW | Nicht gehaltene Karten tauschen |
++| PAYS | Gewinntabelle anzeigen |
+ 
+ ## Spieldetails
+ 
+@@ -32,10 +40,6 @@ Starte mit DEAL, klicke auf Karten zum Behalten und schließe die Hand mit DRAW
+ | Mitwirkende (Katalog) | PROFPLANLOZ / GEMINI |
+ | Lizenz (Katalog) | GPL V3 |
+ 
+-## Medien
+-
+-Gameplay-Screenshots und Videos sind auf dieser Seite noch nicht verlinkt.
+-
+ [Katalogindex](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Quellcode als Grundlage der Steuerungshinweise](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.py)
+ 
+ **Sicherheit:** Cartridges und Python-Apps enthalten ausführbaren Code. Die native Konsole führt Cartridges nicht in einer Sandbox aus. Verwende nur vertrauenswürdige Software.
+diff --git a/Video-Poker.md b/Video-Poker.md
+index 5635cf7..f4949c4 100644
+--- a/Video-Poker.md
++++ b/Video-Poker.md
+@@ -10,17 +10,25 @@
+ 
+ A video-poker desktop game with card selection, drawing and hand evaluation.
+ 
+-## Get the game
++![VPOKER / V-POKER in PY16OS](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/games/vpoker_app.png)
+ 
+-**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.p16img)
++*Screenshot taken in PY16OS.*
++
++## Get the game
+ 
+-This game is a PY16OS plugin. Use the Python file and matching icon with PY16OS; see the desktop guide.
++Install it with the STORE app in PY16OS, or copy the Python file and the icon into the `apps/` folder and type `RELOAD` in the PY16OS terminal: [Installing content](Installing-Content).
+ 
+-[PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps)
++**[Open app folder](https://github.com/ProfPlanloz/py16_appstore/tree/main/apps/vpoker_app)** · [Python source](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.py) · [App icon](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.p16img)
+ 
+ ## Controls
+ 
+-Use DEAL to start, click cards to hold them, then use DRAW to finish the hand.
++| Input | Action |
++| --- | --- |
++| BET 1 / MAX | Raise the bet by one / bet the maximum |
++| DEAL | Deal five cards |
++| Click a card | Hold or release it |
++| DRAW | Replace the cards you did not hold |
++| PAYS | Show the payout table |
+ 
+ ## Game details
+ 
+@@ -32,10 +40,6 @@ Use DEAL to start, click cards to hold them, then use DRAW to finish the hand.
+ | Credits (catalog) | PROFPLANLOZ / GEMINI |
+ | License (catalog) | GPL V3 |
+ 
+-## Media
+-
+-Gameplay screenshots and videos are not yet linked on this page.
+-
+ [Catalog index](https://github.com/ProfPlanloz/py16_appstore/blob/main/index.json) · [Source used for controls](https://github.com/ProfPlanloz/py16_appstore/blob/main/apps/vpoker_app/vpoker_app.py)
+ 
+ **Security:** Cartridges and Python apps contain executable code. The native console does not sandbox cartridges. Run only trusted software.
+diff --git a/Wallpaper-Gallery-DE.md b/Wallpaper-Gallery-DE.md
+index 7d57f00..c3ed306 100644
+--- a/Wallpaper-Gallery-DE.md
++++ b/Wallpaper-Gallery-DE.md
+@@ -11,11 +11,11 @@ Entdecke die Hintergrundbilder für PY16OS. Die verfügbaren Vorschauen zeigen n
+ 
+ ## Wallpaper-Sammlung
+ 
+-| Boat | CARSTLE |
++| Boat | Castle |
+ | :---: | :---: |
+-| [![Boat](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [![CARSTLE](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/carstle.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/carstle.png) |
++| [![Boat](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [![Castle](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/castle.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/castle.png) |
+ | Urheberangabe: Gemini | Urheberangabe: Gemini |
+-| [.p16canvas herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/boat.p16canvas) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/boat.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [.p16canvas herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/carstel.p16canvas) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/carstel.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/carstle.png) |
++| [.p16canvas herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/boat.p16canvas) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/boat.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [.p16canvas herunterladen](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/castle.p16canvas) · [Datei ansehen](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/castle.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/castle.png) |
+ 
+ | Forest | Forest 2 |
+ | :---: | :---: |
+diff --git a/Wallpaper-Gallery.md b/Wallpaper-Gallery.md
+index d806071..af4d3fd 100644
+--- a/Wallpaper-Gallery.md
++++ b/Wallpaper-Gallery.md
+@@ -11,11 +11,11 @@ Explore the wallpaper collection for PY16OS. Available previews show native `.p1
+ 
+ ## Wallpaper collection
+ 
+-| Boat | CARSTLE |
++| Boat | Castle |
+ | :---: | :---: |
+-| [![Boat](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [![CARSTLE](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/carstle.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/carstle.png) |
++| [![Boat](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [![Castle](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/castle.png)](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/castle.png) |
+ | Credit: Gemini | Credit: Gemini |
+-| [Download .p16canvas](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/boat.p16canvas) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/boat.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [Download .p16canvas](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/carstel.p16canvas) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/carstel.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/carstle.png) |
++| [Download .p16canvas](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/boat.p16canvas) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/boat.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/boat.png) | [Download .p16canvas](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/p16canvas/castle.p16canvas) · [View file](https://github.com/ProfPlanloz/py16_appstore/blob/main/p16canvas/castle.p16canvas) · [PNG](https://raw.githubusercontent.com/ProfPlanloz/py16_appstore/main/previews/canvas/castle.png) |
+ 
+ | Forest | Forest 2 |
+ | :---: | :---: |
+diff --git a/_Sidebar.md b/_Sidebar.md
+index c649687..780683d 100644
+--- a/_Sidebar.md
++++ b/_Sidebar.md
+@@ -4,8 +4,10 @@
+ 
+ - [Home](Home)
+ - [Getting Started](Getting-Started)
++- [Installing Content](Installing-Content)
+ - [Game Library](Game-Library)
+ - [Application Library](Application-Library)
++  - [B-IMG](B-IMG) · [CANVAS256](Canvas256)
+ - [PY16OS and Desktop Apps](PY16OS-and-Desktop-Apps)
+ - [Asset Library](Asset-Library)
+   - [Wallpaper Gallery](Wallpaper-Gallery)
+@@ -19,18 +21,22 @@
+ 
+ - [Startseite](Home-DE)
+ - [Erste Schritte](Getting-Started-DE)
++- [Inhalte installieren](Installing-Content-DE)
+ - [Spielebibliothek](Game-Library-DE)
+ - [Anwendungsbibliothek](Application-Library-DE)
++  - [B-IMG](B-IMG-DE) · [CANVAS256](Canvas256-DE)
+ - [PY16OS und Desktop-Anwendungen](PY16OS-and-Desktop-Apps-DE)
+ - [Asset-Bibliothek](Asset-Library-DE)
++  - [Wallpaper-Galerie](Wallpaper-Gallery-DE)
+   - [Icon- und Pixel-Art-Galerie](Icon-Gallery-DE)
+   - [Animationsgalerie](Animation-Gallery-DE)
+-  - [Wallpaper-Galerie](Wallpaper-Gallery-DE)
+ - [Dateitypen und Formate](File-Types-and-Formats-DE)
+ - [Index-Spezifikation](Index-Specification-DE)
+ - [Eigene Inhalte beitragen](Contributing-Content-DE)
+ 
+-### Featured Games / Ausgewählte Spiele
++### Games / Spiele
++
++<details><summary>PDF cartridges / PDF-Cartridges</summary>
+ 
+ - **PY16 Casino** · [EN](PY16-Casino) · [DE](PY16-Casino-DE)
+ - **Killerland99** · [EN](Killerland99) · [DE](Killerland99-DE)
+@@ -38,3 +44,21 @@
+ - **PY16 Backgammon** · [EN](PY16-Backgammon) · [DE](PY16-Backgammon-DE)
+ - **Tux Adventure** · [EN](Tux-Adventure) · [DE](Tux-Adventure-DE)
+ - **CUP16** · [EN](CUP16) · [DE](CUP16-DE)
++- **PY16 Chess** · [EN](Chess-Sunfish) · [DE](Chess-Sunfish-DE)
++
++</details>
++
++<details><summary>PY16OS games / PY16OS-Spiele</summary>
++
++- **ARKANOID** · [EN](Arkanoid) · [DE](Arkanoid-DE)
++- **MAHJONG** · [EN](Mahjong) · [DE](Mahjong-DE)
++- **MINEN** · [EN](Minesweeper) · [DE](Minesweeper-DE)
++- **OICHIKABU** · [EN](Oichi-Kabu) · [DE](Oichi-Kabu-DE)
++- **SUDOKU** · [EN](Sudoku) · [DE](Sudoku-DE)
++- **V-POKER** · [EN](Video-Poker) · [DE](Video-Poker-DE)
++
++</details>
++
++---
++
++[PY16 Wiki](https://github.com/ProfPlanloz/py16/wiki) · [Web Player](https://profplanloz.github.io/py16-web-player/)
