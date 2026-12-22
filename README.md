@@ -1,6 +1,3 @@
-
-[![Watch Gameplay](https://img.youtube.com/vi/JOnMAxqrif8/hqdefault.jpg)](https://www.youtube.com/watch?v=JOnMAxqrif8)
-
 # PY16 App Store
 
 **Discover. Play. Create. Share.**
