@@ -286,7 +286,7 @@
     {
       "id": "lovecraft_battle",
       "name": "LOVECRAFT_BATTLE",
-      "desc": "BEAT'EM UP(ONLY .PY)",
+      "desc": "BEAT'EM UP",
       "version": "1.0",
       "author": "PROFPLANLOZ / CHATGPT / CLAUDE ",
       "created": "2025-12-22",
@@ -294,7 +294,7 @@
       "lang": ["DE", "EN", "ES", "FR", "PT"],
       "tags": ["GAME", "ZIP", "BEAT'EM UP", "HORROR"],
       "files": [
-        "carts/lovecraft_battle.zip"
+        "carts/lovecraft_battle.pdf"
       ]
     },
     {
