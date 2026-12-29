@@ -369,7 +369,7 @@
     },
     {
       "id": "py16chess_sunfish",
-      "name": "PYCHESS_SUNFISH",
+      "name": "PYCHESS SUNFISH",
       "desc": "CHESS SUNFISH",
       "version": "1.0",
       "author": "THOMAS AHLE / PROFPLANLOZ / CLAUDE / GEMINI",
@@ -380,6 +380,20 @@
       "files": [
         "carts/py16chess_sunfish.pdf",
         "license/LICENSE_GPL_V3.txt"
+      ]
+    },
+    {
+      "id": "py16_tennis",
+      "name": "PY16 TENNIS",
+      "desc": "1 - 4 PLAYER TENNIS GAME",
+      "version": "1.0",
+      "author": "PROFPLANLOZ / CLAUDE",
+      "created": "2025-12-29",
+      "license": "GPL V3",
+      "lang": ["EN"],
+      "tags": ["GAME", "CART", "SPORT", "TENNIS"],
+      "files": [
+        "carts/py_16_tennis.pdf"
       ]
     },
     {
