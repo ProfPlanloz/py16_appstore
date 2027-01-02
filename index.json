@@ -208,7 +208,7 @@
       "tags": ["APP", "PLUGIN", "STARS"],
       "files": [
         "apps/star_map_app/starmap.py",
-        "apps/star_map_app/starmap.p16img"
+        "apps/star_map_app/starmap.p16img",
         "apps/star_map_app/CATALOG-LICENSE.txt"
       ]
     },
